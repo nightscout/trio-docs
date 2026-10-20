@@ -327,11 +327,11 @@ nav:
               - Trio Notifications: configuration/settings/notifications/trio-notifications.md
               - Live Activity: configuration/settings/notifications/live-activity.md
               - Calendar Events: configuration/settings/notifications/calendar-events.md
-          - Services ✏️:
+          - Services:
               - configuration/settings/services/index.md
-              - Nightscout ✏️: configuration/settings/services/nightscout.md
+              - Nightscout: configuration/settings/services/nightscout.md
               - Tidepool ✏️: configuration/settings/services/tidepool.md
-              - Apple Health ✏️: configuration/settings/services/apple-health.md
+              - Apple Health: configuration/settings/services/apple-health.md
           - Closing The Loop: configuration/settings/closed-loop.md
 
   - Help:
