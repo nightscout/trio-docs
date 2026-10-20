@@ -75,8 +75,8 @@ These commands are sent via **encrypted push notifications** directly to the Tri
     - Shared Secret generated and copied from Trio
 
 2. **LoopFollow App**
-    - Version 4.0 or newer
-    - See https://loopfollowdocs.org/build/build-options for building instructions
+    - Use the latest version of LoopFollow **and** the latest version of Trio, each built from its `main` branch. Keep both apps updated; older versions may not work together
+    - See [LoopFollow build options](https://loopfollowdocs.org/build/build-options) for building instructions
 
 3. **Apple Developer Account Details** (for APNS)  
     - Team ID
@@ -305,7 +305,7 @@ LoopFollow with Trio Remote Control uses multiple layers of security:
 3. **Time-Window Validation**: Commands expire after 10 minutes
 4. **Feature Toggle**: Remote control can be disabled instantly in Trio
 5. **Response Notifications**: Immediate feedback on command success/failure
-6. **Audit Trail**: All commands logged to Nightscout
+6. **Audit Trail**: Treatments created by remote commands (boluses, carbs, temp targets, overrides) are uploaded to Nightscout like any other treatment
 
 The Trio user always maintains final control—remote control can be disabled at any time in Trio settings.
 
@@ -323,6 +323,7 @@ LoopFollow transforms Trio into a remotely monitorable and controllable diabetes
 For caregivers of children, parents of teens, or anyone who wants to support a Trio user, LoopFollow provides peace of mind with powerful monitoring and remote capabilities.
 
 **Resources**:
+
 - LoopFollow GitHub: [https://github.com/loopandlearn/LoopFollow](https://github.com/loopandlearn/LoopFollow)
 - LoopFollow Documentation: Check app's built-in help
 - Trio Remote Control: See [Remote Control documentation](../../configuration/settings/features/remote-control.md)
