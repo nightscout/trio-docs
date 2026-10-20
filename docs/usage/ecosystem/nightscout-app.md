@@ -4,9 +4,7 @@ Nightscout is a cloud-based diabetes data platform that Trio can integrate with 
 
 !!! info "Learn more about Nightscout"
     - [Nightscout Docs](https://nightscout.github.io/)
-    
-!!! warning "*Nightscout* version must be 15.0.2 or later"
-    To properly display the OpenAPS pill with Trio 0.5.x (or later), your *Nightscout* version must be 15.0.2 (or later).
+
 ---
 
 ## Overview
@@ -97,7 +95,10 @@ Before configuring Trio to work with Nightscout, you need:
 </div>
 
 !!!info "What in the world is this information in the OpenAPS pill?!?"
-    When you tap on the OpenAPS Pill, the details it provides can look very confusing if you don't understand what it's saying. [This page](../../usage/explained/current-loop-status-explained.md) in the docs will hopefully make it a little easier to understand.
+    When you tap on the OpenAPS Pill, the details it provides can look very confusing if you don't understand what it's saying.
+
+    ![Expanded OpenAPS Pill](img/expanded-openaps-pill.png){width="600"}
+    {align="center"}
 
 ### 2. Looping Status
 
@@ -388,7 +389,7 @@ Multiple apps uploading to same Nightscout site
 
 1. If the Debug Info in *LoopFollow* is missing a Device Token or a Bundle ID, as shown on the left side of the graphic, you need to make sure the [*Loop* app is no longer uploading to *Nightscout*](#coming-from-loop) and proceed to step 2. If those are NOT empty, proceed to step 2.
 2. To force a profile to update to *Nightscout*, go to the Trio app and toggle Allow Uploading to Nightscout off (disable) and then enable it again.
-2. Once the user has toggled "Allow Uploading to Nightscout", *LoopFollow* needs to be refreshed (pull down glucose value to refresh) or re-started in order to fetch the correct information. *LoopFollow* will refresh eventually, but most users are impatient.
+3. Once the user has toggled "Allow Uploading to Nightscout", *LoopFollow* needs to be refreshed (pull down glucose value to refresh) or re-started in order to fetch the correct information. *LoopFollow* will refresh eventually, but most users are impatient.
 
 ![LoopFollow update profile](img/lf-update-profile.png){width="600"}
 {align=center}
