@@ -160,8 +160,8 @@ This ensures Trio continues to receive glucose updates and run loop cycles even 
 - Bluetooth transmitter actively connected
 - iOS Bluetooth permissions granted to both apps
 
-!!! tip "Heartbeat Help"
-    The heartbeat feature is optional but highly recommended. Without it, Trio may miss glucose readings or loop cycles when the phone is locked for extended periods.
+!!! warning "Heartbeat Needed for Reliable Looping"
+    Enable the heartbeat in xDrip4iOS — without it, your app will not loop properly when the phone is locked or Trio is in the background.
 
 ---
 
@@ -369,7 +369,7 @@ xDrip4iOS integration with Trio provides:
 - Build both apps with matching app group ID
 - Configure xDrip4iOS with your CGM transmitter
 - Select xDrip4iOS as CGM source in Trio
-- Optionally enable heartbeat for background operation
+- Enable heartbeat for reliable background operation
 
 For detailed xDrip4iOS setup and CGM-specific instructions, visit the [xDrip4iOS documentation](https://xdrip4ios.readthedocs.io/).
 
