@@ -14,7 +14,7 @@
 
 1. Open Trio and navigate to **Settings → Services → Nightscout → Connect**
 2. Enter your Nightscout **URL** (without trailing slash)
-    - Example: `https://yoursite.herokuapp.com`
+    - Example: `https://your-site-name.example.com`
 3. Enter your [**API Secret**](https://nightscout.github.io/nightscout/setup_variables/#api-secret-nightscout-password)
     - This is the same secret you configured in Nightscout
     - Stored securely in iOS Keychain
@@ -37,7 +37,7 @@ Trio will test the connection by uploading a test treatment. If successful, your
 
 - **Upload**:
     - Enable **Allow Uploading to Nightscout** toggle
-        - Optionally enable **Upload Glucose** if you want CGM data uploaded from Trio rather than from your CGM
+        - Turn on **Upload Glucose** if you want Trio to upload your CGM readings. Leave it off if another app already uploads them to the same site
         - Trio immediately uploads your current profile when enabled
     - [What Trio Uploads to Nightscout](../../../usage/ecosystem/nightscout-app.md#what-trio-uploads-to-nightscout)
 
@@ -46,8 +46,8 @@ Trio will test the connection by uploading a test treatment. If successful, your
 
 - **Download**:
     - Enable **Allow Fetching from Nightscout** toggle
-        - Trio will download carbs, temp targets, and optionally glucose from Nightscout
-        - Used as backup or when using Nightscout as primary CGM source
+        - Trio will download carbs and temp targets entered in Nightscout
+        - Glucose download (Nightscout as CGM, Backfill Glucose) works whether or not this is on
     - [What Trio Downloads from Nightscout](../../../usage/ecosystem/nightscout-app.md#what-trio-downloads-from-nightscout)
 
 ![Fetch](img/fetch.png#only-light){width="250"}
