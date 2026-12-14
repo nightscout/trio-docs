@@ -230,7 +230,7 @@ There are two ways for a caregiver to send commands to *Trio*:
 1. Check that the URL is correct and starts with `https://`.
 2. Check that the API secret matches the one in your *Nightscout* site's settings.
 3. Check that the iPhone has an internet connection.
-4. Open your *Nightscout* URL in Safari to confirm the site is up.
+4. Open your *Nightscout* URL in an internet browser such as Safari to confirm the site is up.
 
 ### Data Not Appearing in Nightscout
 

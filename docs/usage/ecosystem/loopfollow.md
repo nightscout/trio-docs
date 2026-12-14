@@ -35,9 +35,9 @@ Each copy of *LoopFollow* follows one person. To follow up to three people, also
 ## Remote Control Safety
 
 !!! danger "Remote commands deliver real insulin"
-    - Only send commands with the *Trio* user's knowledge and consent.
+    - Only send commands with the *Trio* user's consent or, for a child, the consent of their parent or caregiver, who may be managing care remotely, including at school.
     - Check current glucose, insulin on board (IOB) and carbs on board (COB) before sending a bolus or meal.
-    - Make sure someone is with the *Trio* user, or able to reach them, if something goes wrong.
+    - Know how to reach the *Trio* user or their caregiver if assistance is needed, especially when the user is alone or away from home.
     - Talk with your care team about how remote commands fit into your diabetes plan.
 
 *Trio* checks every remote command before acting on it. It rejects commands that:
