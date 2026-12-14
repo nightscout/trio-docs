@@ -738,29 +738,31 @@
 <p class="admonition-title">Tip</p>
 <p>You must first choose <code>Logarithmic</code> or <code>Sigmoid</code> before any other dynamic features will appear</p>
 </div>
-<p>Activating this feature allows Trio to calculate your <a href="../autosens/#sensitivity-ratio">Sensitivity Ratio</a> using the logarithmic dynamic formula, rather than the <a href="../autosens/#autosens">Autosens formula</a> with each loop cycle by considering factors such as: your current glucose, the weighted total daily dose of insulin (TDD), your adjustment factor setting (AF), and a few other data points. Using Logarithmic Dynamic <abbr title="Insulin Sensitivity Factor; how many points your blood sugar will drop for each unit of insulin; sometimes called Correction Factor">ISF</abbr> allows you to customize your Sensitivity Ratio calculation beyond what is allowed with Autosens.  </p>
-<p>Below is the formula used for calculating the Sensitivity Ratio using Logarithmic Dynamic <abbr title="Insulin Sensitivity Factor; how many points your blood sugar will drop for each unit of insulin; sometimes called Correction Factor">ISF</abbr> for mg/dL:</p>
+<p>Activating this feature allows Trio to calculate your <a href="../autosens/#sensitivity-ratio">Sensitivity Ratio</a> using the logarithmic dynamic <abbr title="Insulin Sensitivity Factor; how many points your blood sugar will drop for each unit of insulin; sometimes called Correction Factor">ISF</abbr> formula, replacing the <a href="../autosens/#autosens">Autosens formula</a>.</p>
+<p>Clinicians sometimes use a "1800-rule" to estimate <abbr title="Insulin Sensitivity Factor; how many points your blood sugar will drop for each unit of insulin; sometimes called Correction Factor">ISF</abbr>, where <abbr title="Insulin Sensitivity Factor; how many points your blood sugar will drop for each unit of insulin; sometimes called Correction Factor">ISF</abbr> = 1800/TDD for mg/dL/U units (100/TDD for mmol/L/U). Dynamic <abbr title="Insulin Sensitivity Factor; how many points your blood sugar will drop for each unit of insulin; sometimes called Correction Factor">ISF</abbr> with the logarithmic formula extends this by continuously tracking 10-day TDD history and weighting recent values (<a href="#weighted-average-of-tdd">Weighted TDD</a>). Additionally, Weighted TDD is adjusted by a logarithm of the current glucose value such that</p>
 <div class="arithmatex">\[
-Sensitivity\ Ratio = ProfileISF \times AF \times TDD \times \ln{}\left(\frac{\left(\frac{Glucose}{Peak}\right)+1}{1800}\right)
+Calculated\ Sensitivity =
+\frac{1800}
+{Weighted\ TDD \times \ln\left(\frac{Glucose}{120-peak} + 1\right) \times AF}
 \]</div>
-<p>Here is that same formula adjusted for mmol/L:</p>
+<p>where sensitivity uses mg/dL/U units and <span class="arithmatex">\(Glucose\)</span> mg/dL units. <span class="arithmatex">\(AF\)</span> denotes <a href="#adjustment-factor-logarithmic">adjustment factor</a>. <span class="arithmatex">\(peak\)</span> is the insulin peak time in minutes: 65 for the Rapid-Acting insulin curve and 50 for Ultra-Rapid, unless <a href="../additionals/#use-custom-peak-time">Use Custom Peak Time</a> is on, in which case your custom <a href="../additionals/#insulin-peak-time">Insulin Peak Time</a> is used.</p>
+<p>Here is the same formula for mmol/L, where sensitivity uses mmol/L/U units and <span class="arithmatex">\(Glucose\)</span> mmol/L units:</p>
 <div class="arithmatex">\[
-Sensitivity\ Ratio = ProfileISF \times AF \times TDD \times \ln{}\left(\frac{\left(\frac{Glucose}{0.0555 \times Peak}\right)+1}{100}\right)
+Calculated\ Sensitivity =
+\frac{100}
+{Weighted\ TDD \times \ln\left(\frac{Glucose}{0.0555 \times \left(120-peak\right)} + 1\right) \times AF}
 \]</div>
-<div class="admonition info">
-<p class="admonition-title">Info</p>
-<p>This formula considers your profile <abbr title="Insulin Sensitivity Factor; how many points your blood sugar will drop for each unit of insulin; sometimes called Correction Factor">ISF</abbr>, current glucose, total daily dose (TDD over the last 24 hours), insulin peak effect (Peak), and Adjustment Factor (AF) that allows for user tuning of Dynamic <abbr title="Insulin Sensitivity Factor; how many points your blood sugar will drop for each unit of insulin; sometimes called Correction Factor">ISF</abbr>.</p>
-</div>
-<p>After the Sensitivity Ratio is calculated, your Calculated Sensitivity is then determined by using the same formula as <a href="../autosens/#calculated-sensitivity">Autosens</a>:</p>
-<div class="arithmatex">\[
-Calculated\ Sensitivity = \frac{ProfileISF}{Sensitivity\ Ratio}
-\]</div>
+<p>We can then compare this calculated value to the profile and conclude that</p>
+<div class="arithmatex">\[ Sensitivity\ Ratio = \frac{ProfileISF}{Calculated\ Sensitivity}. \]</div>
+<p>The Sensitivity Ratio is then limited by your <a href="../autosens/#autosens-min">Autosens Min</a> and <a href="../autosens/#autosens-max">Autosens Max</a> settings. If the formula gives a ratio above Autosens Max, Trio uses Autosens Max instead. If it gives one below Autosens Min, Trio uses Autosens Min.</p>
+<p>For visual representation, see the <a href="#logarithmic-desmos-graphs">Desmos graphs</a>.</p>
 <hr/>
 <h2 id="dynamic-isf-sigmoid">Dynamic <abbr title="Insulin Sensitivity Factor; how many points your blood sugar will drop for each unit of insulin; sometimes called Correction Factor">ISF</abbr>: Sigmoid<a class="headerlink" href="#dynamic-isf-sigmoid" title="Link to this section for reference">¶</a></h2>
 <p><strong>Default:</strong> <em>Disabled</em></p>
-<p>Turning on the Sigmoid Formula setting replaces the default logarithmic formula used to determine your Sensitivity Ratio. Your Calculated Sensitivity is calculated using a sigmoid curve rather than the logarithmic function.</p>
-<p>The curve's steepness, reflecting how big adjustments are from one reading to another, is influenced by the <a href="#sigmoid-adjustment-factor">Adjustment Factor</a>, while <a href="../autosens/#autosens-max">Autosens Max</a> and <a href="../autosens/#autosens-min">Min</a> settings determine the limits of the ratio adjustment. Autosens Max and Min can also influence the curve's steepness with the Sigmoid Formula.</p>
-<p>When using the Sigmoid Formula, Total Daily Dose (TDD) has much less of an impact on adjustments to sensitivity. Sigmoid is more reliant upon how far from the target your glucose readings are.</p>
+<p>Turning on the Sigmoid Formula setting replaces the default logarithmic formula used to determine your Sensitivity Ratio. The sigmoid (S-shaped) function is used to adjust <abbr title="Insulin Sensitivity Factor; how many points your blood sugar will drop for each unit of insulin; sometimes called Correction Factor">ISF</abbr> as glucose moves away from the target. A key difference between the Sigmoid and Logarithmic formulas is that Logarithmic uses the "1800-rule" as baseline, while Sigmoid uses your profile <abbr title="Insulin Sensitivity Factor; how many points your blood sugar will drop for each unit of insulin; sometimes called Correction Factor">ISF</abbr> and target glucose.</p>
+<p>The <a href="../autosens/">Autosens Min and Max settings</a> set the limits for the Sensitivity Ratio, and so for the calculated <abbr title="Insulin Sensitivity Factor; how many points your blood sugar will drop for each unit of insulin; sometimes called Correction Factor">ISF</abbr>. The <a href="#sigmoid-adjustment-factor">Sigmoid Adjustment Factor</a> setting and recent TDD determine how far glucose has to drift from the target glucose to reach the limits. Consequently, the Sigmoid formula still uses TDD history, but it has a secondary role in contrast to its role in the Logarithmic formula.</p>
+<p>The exact formula is more complex, but the visualization is simple. See the
+<a href="#sigmoid-desmos-graphs">Desmos graphs</a> below.</p>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
 <p>It is not recommended to set <a href="../autosens/#autosens-max">Autosens Max</a> higher than 150% when using Sigmoid</p>
