@@ -138,12 +138,12 @@ The minimum minutes since the last SMB or manual bolus that an automated SMB wil
 - - -
 
 ## Min 5m Carb Impact
-**Default:** _8 mg/dL/5min_  
-**Setting Limits:** _1-20 mg/dL/5min_
+**Default:** _8 mg/dL/5min (0.4 mmol/L/5min)_  
+**Setting Limits:** _1-20 mg/dL/5min (0.1-1.1 mmol/L/5min)_
 
 This setting is used only when carb absorption isn't reflected in glucose data.
 
-The default is an expected 8 mg/dL/5min. This affects how fast COB decays when there is little to no variation in glucose readings. The default setting correlates to a carb absorption rate of 24g/hr at a Carb Sensitivity Factor (CSF) of 4 mg/dL/g.
+The default is an expected 8 mg/dL/5min (0.4 mmol/L/5min). This affects how fast COB decays when there is little to no variation in glucose readings. The default setting correlates to a carb absorption rate of 24g/hr at a Carb Sensitivity Factor (CSF) of 4 mg/dL/g (0.2 mmol/L/g).
 
 !!! info
     This setting is **_only_** used when glucose is not changing after a meal entry. When glucose _is_ changing, your CSF is used to determine carb decay and this setting is ignored.
