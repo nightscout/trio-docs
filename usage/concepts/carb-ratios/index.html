@@ -1066,7 +1066,7 @@ Carb\ Insulin = \frac{Carbs\ Entered + Current\ COB}{Carb\ Ratio}
 <p class="admonition-title">Understanding <abbr title="Carb Ratio; how many grams of carbs are covered by one unit of rapid-acting insulin">CR</abbr> Adjustments</p>
 <ul>
 <li><strong>Lower <abbr title="Carb Ratio; how many grams of carbs are covered by one unit of rapid-acting insulin">CR</abbr> number</strong> = More insulin per gram of carbs = More aggressive</li>
-<li><strong>Higher <abbr title="Carb Ratio; how many grams of carbs are covered by one unit of rapid-acting insulin">CR</abbr> number</strong> = Less insulin per gram of carbs = Less conservative</li>
+<li><strong>Higher <abbr title="Carb Ratio; how many grams of carbs are covered by one unit of rapid-acting insulin">CR</abbr> number</strong> = Less insulin per gram of carbs = More conservative</li>
 </ul>
 <p>Example: Changing from <abbr title="Carb Ratio; how many grams of carbs are covered by one unit of rapid-acting insulin">CR</abbr> 10 to <abbr title="Carb Ratio; how many grams of carbs are covered by one unit of rapid-acting insulin">CR</abbr> 8 means you'll get MORE insulin for the same carbs.</p>
 </div>
@@ -1121,14 +1121,14 @@ Carb\ Insulin = \frac{Carbs\ Entered + Current\ COB}{Carb\ Ratio}
 <li>
 <p><abbr title="Carb Ratio; how many grams of carbs are covered by one unit of rapid-acting insulin">CR</abbr> is used to determine your Carb Sensitivity Factor (CSF)</p>
 <ul>
-<li><strong>Formula</strong>: <span class="arithmatex">\(CSF=\frac{Carb\ Ratio}{\mathit{IS}\mathit{F}}\)</span></li>
+<li><strong>Formula</strong>: <span class="arithmatex">\(CSF=\frac{\mathit{IS}\mathit{F}}{Carb\ Ratio}\)</span></li>
 <li>CSF shows how much 1g of carbohydrate will raise your glucose</li>
 </ul>
 </li>
 <li>
 <p>Carb Sensitivity Factor, derived from <abbr title="Carb Ratio; how many grams of carbs are covered by one unit of rapid-acting insulin">CR</abbr>, is used to determine how many carbs have been absorbed during that loop cycle</p>
 <ul>
-<li><strong>Formula</strong>: <span class="arithmatex">\(Increase\ in\ glucose \times CSF\)</span></li>
+<li><strong>Formula</strong>: <span class="arithmatex">\(\frac{Increase\ in\ glucose}{CSF}\)</span></li>
 <li>Your <abbr title="Carbs on Board, affects automated insulin delivery">COB</abbr> will be reduced by this amount*</li>
 </ul>
 </li>

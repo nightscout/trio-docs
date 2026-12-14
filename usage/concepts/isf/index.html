@@ -1165,9 +1165,10 @@ Bill requires 15% more insulin.</p>
 <p class="admonition-title">Understanding <abbr title="Insulin Sensitivity Factor; how many points your blood sugar will drop for each unit of insulin; sometimes called Correction Factor">ISF</abbr> Adjustments</p>
 <ul>
 <li><strong>Lower <abbr title="Insulin Sensitivity Factor; how many points your blood sugar will drop for each unit of insulin; sometimes called Correction Factor">ISF</abbr> number</strong> = More insulin per unit of glucose correction = More aggressive</li>
-<li><strong>Higher <abbr title="Insulin Sensitivity Factor; how many points your blood sugar will drop for each unit of insulin; sometimes called Correction Factor">ISF</abbr> number</strong> = Less insulin per unit of glucose correction = Less conservative</li>
+<li><strong>Higher <abbr title="Insulin Sensitivity Factor; how many points your blood sugar will drop for each unit of insulin; sometimes called Correction Factor">ISF</abbr> number</strong> = Less insulin per unit of glucose correction = More conservative</li>
 </ul>
-<p>This can be counterintuitive at first!</p>
+<p>This can be counterintuitive at first, but it makes sense if you
+consider that the setting is about <strong>insulin sensitivity</strong>.</p>
 </div>
 <hr/>
 <h2 id="relationship-to-other-settings">Relationship to Other Settings<a class="headerlink" href="#relationship-to-other-settings" title="Link to this section for reference">¶</a></h2>
@@ -1206,12 +1207,12 @@ Total\ Insulin = \frac{Current\ BG - Target\ BG}{ISF} + \frac{Carbs}{CR} + Trend
 <p><abbr title="Insulin Sensitivity Factor; how many points your blood sugar will drop for each unit of insulin; sometimes called Correction Factor">ISF</abbr> is used to determine how quickly carbs are absorbed in your body and how fast Trio reduces the <abbr title="Carbs on Board, affects automated insulin delivery">COB</abbr> amount.</p>
 <ul>
 <li><abbr title="Insulin Sensitivity Factor; how many points your blood sugar will drop for each unit of insulin; sometimes called Correction Factor">ISF</abbr> is used to determine your Carb Sensitivity Factor (CSF)<ul>
-<li><strong>Formula</strong>: <span class="arithmatex">\(CSF=\frac{Carb\ Ratio}{\mathit{IS}\mathit{F}}\)</span></li>
+<li><strong>Formula</strong>: <span class="arithmatex">\(CSF=\frac{\mathit{IS}\mathit{F}}{Carb\ Ratio}\)</span></li>
 <li>CSF shows how much 1g of carbohydrate will raise your glucose</li>
 </ul>
 </li>
 <li>Carb Sensitivity Factor is used to determine how many carbs have been absorbed during that loop cycle<ul>
-<li><strong>Formula</strong>: <span class="arithmatex">\(Increase\ in\ glucose \times CSF\)</span></li>
+<li><strong>Formula</strong>: <span class="arithmatex">\(\frac{Increase\ in\ glucose}{CSF}\)</span></li>
 <li>Your <abbr title="Carbs on Board, affects automated insulin delivery">COB</abbr> will be reduced by this amount*</li>
 </ul>
 </li>
