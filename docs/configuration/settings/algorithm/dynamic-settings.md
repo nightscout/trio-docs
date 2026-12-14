@@ -14,21 +14,29 @@
 
 Activating this feature allows Trio to calculate your [Sensitivity Ratio](./autosens.md#sensitivity-ratio) using the logarithmic dynamic ISF formula, replacing the [Autosens formula](./autosens.md#autosens).
 
-Clinicians sometimes use a "1800-rule" to estimate ISF, where ISF = 1800/TDD for mg/dL/U units (100/TDD for mmol/L/U). Dynamic ISF with the logarithmic formula extends this by continuously tracking 10-day TDD history and weighting recent values, denoted $TDD_{\text{w}}$ below. Additionally, $TDD_{\text{w}}$ is adjusted by a logarithm of the current BG value such that
+Clinicians sometimes use a "1800-rule" to estimate ISF, where ISF = 1800/TDD for mg/dL/U units (100/TDD for mmol/L/U). Dynamic ISF with the logarithmic formula extends this by continuously tracking 10-day TDD history and weighting recent values ([Weighted TDD](#weighted-average-of-tdd)). Additionally, Weighted TDD is adjusted by a logarithm of the current glucose value such that
 
 $$
 Calculated\ Sensitivity =
 \frac{1800}
-{TDD_{\text{w}} \times \ln\left(\frac{BG}{120-peak} + 1\right) \times AF}
+{Weighted\ TDD \times \ln\left(\frac{Glucose}{120-peak} + 1\right) \times AF}
 $$
 
-where sensitivity uses mg/dL/U units and $BG$ mg/dL units. $AF$ denotes [adjustment factor](#adjustment-factor-logarithmic) and $peak$ denotes your [insulin peak time](./additionals.md#insulin-peak-time) in minutes.
+where sensitivity uses mg/dL/U units and $Glucose$ mg/dL units. $AF$ denotes [adjustment factor](#adjustment-factor-logarithmic). $peak$ is the insulin peak time in minutes: 65 for the Rapid-Acting insulin curve and 50 for Ultra-Rapid, unless [Use Custom Peak Time](./additionals.md#use-custom-peak-time) is on, in which case your custom [Insulin Peak Time](./additionals.md#insulin-peak-time) is used.
 
-For mmol/L units you can first convert glucose to mg/dL, and then convert the calculated sensitivity from mg/dL/U back to mmol/L/U.
+Here is the same formula for mmol/L, where sensitivity uses mmol/L/U units and $Glucose$ mmol/L units:
+
+$$
+Calculated\ Sensitivity =
+\frac{100}
+{Weighted\ TDD \times \ln\left(\frac{Glucose}{0.0555 \times \left(120-peak\right)} + 1\right) \times AF}
+$$
 
 We can then compare this calculated value to the profile and conclude that
 
 $$ Sensitivity\ Ratio = \frac{ProfileISF}{Calculated\ Sensitivity}. $$
+
+The Sensitivity Ratio is then limited by your [Autosens Min](./autosens.md#autosens-min) and [Autosens Max](./autosens.md#autosens-max) settings. If the formula gives a ratio above Autosens Max, Trio uses Autosens Max instead. If it gives one below Autosens Min, Trio uses Autosens Min.
 
 For visual representation, see the [Desmos graphs](#logarithmic-desmos-graphs).
 
@@ -37,11 +45,11 @@ For visual representation, see the [Desmos graphs](#logarithmic-desmos-graphs).
 ## Dynamic ISF: Sigmoid
 **Default:** _Disabled_
 
-Turning on the Sigmoid Formula setting replaces the default logarithmic formula used to determine your Sensitivity Ratio. The sigmoid (S-shaped) function is used to adjust ISF as glucose moves away from the target. A key difference between the Sigmoid and Logarithmic formulas is that Logarithmic uses the "1800-rule" as baseline, while Sigmoid uses your profile ISF and target BG.
+Turning on the Sigmoid Formula setting replaces the default logarithmic formula used to determine your Sensitivity Ratio. The sigmoid (S-shaped) function is used to adjust ISF as glucose moves away from the target. A key difference between the Sigmoid and Logarithmic formulas is that Logarithmic uses the "1800-rule" as baseline, while Sigmoid uses your profile ISF and target glucose.
 
-When BG is outside the target, the [Autosens Min and Max settings](./autosens.md) determine the limits for sensitivity ratio and indirectly for calculated sensitivity. The [Sigmoid Adjustment Factor](#sigmoid-adjustment-factor) setting and recent TDD determine how far glucose has to drift from the target glucose to reach the limits. Consequently, the Sigmoid formula still uses TDD history, but it has a secondary role in contrast to it's role in the Logarithmic formula.
+The [Autosens Min and Max settings](./autosens.md) set the limits for the Sensitivity Ratio, and so for the calculated ISF. The [Sigmoid Adjustment Factor](#sigmoid-adjustment-factor) setting and recent TDD determine how far glucose has to drift from the target glucose to reach the limits. Consequently, the Sigmoid formula still uses TDD history, but it has a secondary role in contrast to its role in the Logarithmic formula.
 
-The exact formula is more complex, but the visualization is simple, see the
+The exact formula is more complex, but the visualization is simple. See the
 [Desmos graphs](#sigmoid-desmos-graphs) below.
 
 !!! warning

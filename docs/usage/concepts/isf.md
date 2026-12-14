@@ -91,7 +91,7 @@ When Autosens is enabled (which it is by default), Trio analyzes 8-24 hours of g
 
 ### 2. Dynamic ISF (Optional)
 
-Dynamic ISF is a more automated way to adjust your settings based on current glucose and historical insulin dosing:
+Dynamic ISF is an alternative to Autosens that adjusts your ISF every loop cycle based on current glucose and recent insulin use (TDD):
 
 - **Requires**: 7 days of TDD data with 85% coverage (minimum 1,715 data points)
 - **Types**: Logarithmic (default) or Sigmoid
@@ -104,8 +104,8 @@ Dynamic ISF is a more automated way to adjust your settings based on current glu
 **Key Parameters**:
 
 - **Adjustment Factor**:
-    - **Sigmoid**: Adjustment Factor controls how quickly ISF and Sensitivity Ratio reaches configured limits, as BG moves away from the target.
-    - **Logarithmic**: Adjustment Factor scales calculated ISF and Sensitivity Ratio.
+    - **Sigmoid**: Adjustment Factor controls how quickly ISF and Sensitivity Ratio reach configured limits, as glucose moves away from the target.
+    - **Logarithmic**: Adjustment Factor scales calculated ISF and Sensitivity Ratio. Raising it makes Dynamic ISF stronger and lowering it makes Dynamic ISF weaker at every glucose level.
 - **Autosens Maximum**: Controls the upper limit of the autosens ratio (default: 120%)
 - **Autosens Minimum**: Controls the lower limit of the autosens ratio (default: 70%)
 - **Weighted Average of TDD**: Blends recent (24h) and historical (10-day) insulin use (default: 35%)
