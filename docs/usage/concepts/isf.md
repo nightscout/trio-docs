@@ -223,7 +223,7 @@ ISF is used to determine how quickly carbs are absorbed in your body and how fas
     - **Formula**: $CSF=\frac{\mathit{IS}\mathit{F}}{Carb\ Ratio}$
     - CSF shows how much 1g of carbohydrate will raise your glucose
 - Carb Sensitivity Factor is used to determine how many carbs have been absorbed during that loop cycle
-    - **Formula**: $Increase\ in\ glucose \times CSF$
+    - **Formula**: $\frac{Increase\ in\ glucose}{CSF}$
     - Your COB will be reduced by this amount*
 
 *If no change is indicated in your glucose readings, your `Min 5m Carb Impact` setting will be used for COB determination

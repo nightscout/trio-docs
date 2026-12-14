@@ -207,7 +207,7 @@ These factors affect meal timing and absorption, not necessarily your CR itself.
     - CSF shows how much 1g of carbohydrate will raise your glucose
 
 - Carb Sensitivity Factor, derived from CR, is used to determine how many carbs have been absorbed during that loop cycle
-    - **Formula**: $Increase\ in\ glucose \times CSF$
+    - **Formula**: $\frac{Increase\ in\ glucose}{CSF}$
     - Your COB will be reduced by this amount*
 
 *If no change is indicated in your glucose readings, your `Min 5m Carb Impact` setting will be used for COB determination
