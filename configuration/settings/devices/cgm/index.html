@@ -439,10 +439,10 @@
 <nav aria-label="Step 2: Select Your CGM" class="md-nav">
 <ul class="md-nav__list">
 <li class="md-nav__item">
-<a class="md-nav__link" href="#dexcom-g5-g6-one">
+<a class="md-nav__link" href="#dexcom-g6-one">
 <span class="md-ellipsis">
       
-        Dexcom G5 / G6 / ONE
+        Dexcom G6 / ONE
       
     </span>
 </a>
@@ -688,10 +688,10 @@
 <nav aria-label="Step 2: Select Your CGM" class="md-nav">
 <ul class="md-nav__list">
 <li class="md-nav__item">
-<a class="md-nav__link" href="#dexcom-g5-g6-one">
+<a class="md-nav__link" href="#dexcom-g6-one">
 <span class="md-ellipsis">
       
-        Dexcom G5 / G6 / ONE
+        Dexcom G6 / ONE
       
     </span>
 </a>
@@ -803,29 +803,219 @@
 <h1 id="cgm"><abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr><a class="headerlink" href="#cgm" title="Link to this section for reference">¶</a></h1>
 <p>This section allows you to choose your glucose data source. Most options are self-explanatory.  For more information on compatible CGMs, please see the following <a href="../../../../install/build/requirements/devices/cgm/#compatible-cgm">link</a>.</p>
 <h2 id="step-1-add-cgm">Step 1: Add <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr><a class="headerlink" href="#step-1-add-cgm" title="Link to this section for reference">¶</a></h2>
-<p>The first step in setting up your continuous glucose monitor (<abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr>) on Trio is to tap the "Add <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr>" button in the Devices Menu</p>
+<p>The first step in setting up your continuous glucose monitor (<abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr>) on Trio is to go to <strong>Settings &gt; Devices &gt; Continuous Glucose Monitor</strong> and tap <strong>Add <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr></strong>. Trio shows the CGMs it supports, grouped by manufacturer.</p>
 <p align="center"><a class="glightbox" data-desc-position="bottom" data-height="auto" data-type="image" data-width="auto" href="../img/cgm_setup.png"><img alt="CGM Setup" src="../img/cgm_setup.png"/></a></p>
 <h2 id="step-2-select-your-cgm">Step 2: Select Your <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr><a class="headerlink" href="#step-2-select-your-cgm" title="Link to this section for reference">¶</a></h2>
 <p>Select your <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr> from the in-app menu and from the options below for step by step instructions. The links below will guide you through the connection instructions for your specific <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr>:  </p>
-<ul>
-<li><a href="#dexcom-g5-g6-one">Dexcom G5 / G6 / ONE</a></li>
-<li><a href="#dexcom-g7-one">Dexcom G7 / ONE+</a></li>
-<li><a href="#dexcom-share">Dexcom Share</a></li>
-<li><a href="#freestyle-libre-1-2-2-plus">FreeStyle Libre 1 / 2 / 2 Plus</a></li>
-<li><a href="#freestyle-libre-3-3-plus">FreeStyle Libre 3 / 3 Plus</a></li>
-<li><a href="#eversense-e3-365">Eversense E3 / 365</a></li>
-<li><a href="#glucose-simulator">Glucose Simulator</a> </li>
-<li><a href="#nightscout-as-cgm"><abbr title="a personal website used to view your glucose and diabetes management data.">Nightscout</abbr> as <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr></a> </li>
-<li><a href="#xdrip4ios">xDrip4iOS</a> </li>
-</ul>
+<p>The in-app menu groups the choices by manufacturer, in this order:</p>
+<table>
+<thead>
+<tr>
+<th>Section in the menu</th>
+<th>Name in the menu</th>
+<th>Instructions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Abbott</td>
+<td>FreeStyle Libre 1 / 2 / 2+</td>
+<td><a href="#freestyle-libre-1-2-2-plus">FreeStyle Libre 1 / 2 / 2 Plus</a></td>
+</tr>
+<tr>
+<td>Abbott</td>
+<td>FreeStyle Libre 3 / 3+</td>
+<td><a href="#freestyle-libre-3-3-plus">FreeStyle Libre 3 / 3 Plus</a></td>
+</tr>
+<tr>
+<td>Dexcom</td>
+<td>Dexcom G6 / ONE</td>
+<td><a href="#dexcom-g6-one">Dexcom G6 / ONE</a></td>
+</tr>
+<tr>
+<td>Dexcom</td>
+<td>Dexcom G7 / ONE+ / Stelo</td>
+<td><a href="#dexcom-g7-one">Dexcom G7 / ONE+</a></td>
+</tr>
+<tr>
+<td>Roche</td>
+<td>Accu-Chek SmartGuide</td>
+<td><a href="#accu-chek-smartguide">Accu-Chek SmartGuide</a></td>
+</tr>
+<tr>
+<td>Senseonics</td>
+<td>Eversense (E3, E365)</td>
+<td><a href="#eversense-e3-365">Eversense E3 / 365</a></td>
+</tr>
+<tr>
+<td>Syai</td>
+<td>Syai Ultra</td>
+<td><a href="../../../../install/build/requirements/devices/cgm/#syai-ultra">Syai Ultra</a></td>
+</tr>
+<tr>
+<td>Other Sources</td>
+<td><abbr title="a personal website used to view your glucose and diabetes management data.">Nightscout</abbr> as <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr></td>
+<td><a href="#nightscout-as-cgm"><abbr title="a personal website used to view your glucose and diabetes management data.">Nightscout</abbr> as <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr></a></td>
+</tr>
+<tr>
+<td>Other Sources</td>
+<td>xDrip4iOS</td>
+<td><a href="#xdrip4ios">xDrip4iOS</a></td>
+</tr>
+<tr>
+<td>Simulator</td>
+<td>Glucose Simulator</td>
+<td><a href="#glucose-simulator">Glucose Simulator</a></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title">Dexcom G5 is no longer supported</p>
+<p>Support for Dexcom G5 was dropped in Trio v1.1.0. Dexcom G5 transmitters (their IDs start with 4) cannot be added. If you used a G5 in an earlier version of Trio, no <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr> is selected after you update, and Trio receives no glucose readings until you add a supported <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr>.</p>
+</div>
 <hr/>
-<h3 id="dexcom-g5-g6-one">Dexcom G5 / G6 / ONE<a class="headerlink" href="#dexcom-g5-g6-one" title="Link to this section for reference">¶</a></h3>
-<p>Trio will intercept glucose readings between the transmitter and the Dexcom app. If you are using a Dexcom G5, G6, or ONE sensor, tap Configuration <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr> to enter your transmitter's 6-digit ID. <em>Dexcom Share Credentials are not necessary</em>. When you switch transmitters, you must delete your current transmitter from Trio by tapping Configuration <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr>, scrolling down, and tapping Delete <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr>. Once you do this, you can add the new transmitter with its Transmitter ID.</p>
+<h3 id="dexcom-g6-one">Dexcom G6 / ONE<a class="headerlink" href="#dexcom-g6-one" title="Link to this section for reference">¶</a></h3>
+<p>Trio can get readings from a Dexcom G6 or Dexcom ONE transmitter in two ways. You choose one during setup and can change it later.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Direct (Recommended)</th>
+<th>Listen to the Dexcom app</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dexcom app</td>
+<td>Must not be connected to this transmitter</td>
+<td>Required. It must be installed on the same phone and running the sensor session</td>
+</tr>
+<tr>
+<td>Start and stop sensor, sensor code, calibration</td>
+<td>In Trio</td>
+<td>In the Dexcom app</td>
+</tr>
+<tr>
+<td>Missed readings after a gap</td>
+<td>Trio asks the transmitter for them</td>
+<td>Filled in only when the Dexcom app asks for them</td>
+</tr>
+<tr>
+<td>Dexcom Share / Follow / Clarity</td>
+<td>Nothing is uploaded to Dexcom Share or Clarity</td>
+<td>The Dexcom app uploads, as usual</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title">Dexcom Follow and Clarity stop in Direct mode</p>
+<p>Trio does not upload G6 readings to Dexcom Share or Dexcom Clarity, and it does not ask for Dexcom Share credentials. In Direct mode, the Dexcom app is not connected either, so anyone following you in the Dexcom Follow app stops getting readings, and no new data reaches your Clarity reports. Followers can use <a href="../../services/nightscout/"><abbr title="a personal website used to view your glucose and diabetes management data.">Nightscout</abbr></a> instead.</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Only one app can talk to the transmitter in Direct mode</p>
+<p>In Direct mode, the Dexcom app must not be connected to the same transmitter. If both apps are connected, they interfere with each other and you can lose readings. The Dexcom app's alerts will not reach you in Direct mode, so review Trio's own <a href="../../notifications/trio-notifications/#glucose-alarm-limits">Glucose Alarm Limits</a> first.</p>
+</div>
 <p><strong>Step 3</strong>
-Enter your 6-digit Dexcom transmitter ID.</p>
-<p align="center"><a class="glightbox" data-desc-position="bottom" data-height="auto" data-type="image" data-width="auto" href="../img/1_dexcom_g5_g6_setup.png"><img alt="Dexcom G5 G6 One" src="../img/1_dexcom_g5_g6_setup.png" width="300px"/></a></p>
+Read the introduction screen and continue.</p>
 <p><strong>Step 4</strong>
+Type the 6-character transmitter ID, or tap "Scan package code" to scan the code on the transmitter box with your camera. The ID is on the transmitter box next to the barcode, and on the back of the transmitter.</p>
+<p align="center"><a class="glightbox" data-desc-position="bottom" data-height="auto" data-type="image" data-width="auto" href="../img/1_dexcom_g6_transmitter_id.png"><img alt="Dexcom G6 Transmitter ID" src="../img/1_dexcom_g6_transmitter_id.png" width="300px"/></a></p>
+<p><strong>Step 5</strong>
+Choose "Direct" or "Listen to the Dexcom app".</p>
+<p align="center"><a class="glightbox" data-desc-position="bottom" data-height="auto" data-type="image" data-width="auto" href="../img/2_dexcom_g6_direct.png"><img alt="Dexcom G6 Direct" src="../img/2_dexcom_g6_direct.png" width="300px"/></a></p>
+<p><strong>Step 6</strong>
+Trio shows where to wear the sensor. Tap "HOW TO APPLY A SENSOR" for step-by-step instructions, then tap "Next". If you are already wearing the sensor, tap "Next".</p>
+<p><strong>Step 7 (Direct only)</strong>
+Type the 4-digit code from the adhesive label of the sensor applicator, or tap "Scan applicator code", then tap "Use This Code". Use the code of the applicator you insert. A code from a different applicator makes readings inaccurate.
+If your sensor has no code, tap "Start Without a Code". The transmitter then asks for two fingerstick glucose values after warmup, and for one more value each day.</p>
+<p align="center"><a class="glightbox" data-desc-position="bottom" data-height="auto" data-type="image" data-width="auto" href="../img/3_dexcom_g6_sensor_code.png"><img alt="Dexcom G6 Sensor Code" src="../img/3_dexcom_g6_sensor_code.png" width="300px"/></a></p>
+<p><strong>Step 8</strong>
+Trio shows "Connecting to your transmitter". The transmitter talks to your phone about once every 5 minutes, so this can take a few minutes. Keep your phone near the transmitter. In Direct mode, <abbr title="operating system used by Apple Mobile devices (iPhone, iPod, iPad)">iOS</abbr> shows a Bluetooth pairing request the first time. Tap "Pair" within about a minute.</p>
+<p align="center"><a class="glightbox" data-desc-position="bottom" data-height="auto" data-type="image" data-width="auto" href="../img/4_dexcom_g6_pairing.png"><img alt="Dexcom G6 Pairing" src="../img/4_dexcom_g6_pairing.png" width="300px"/></a></p>
+<p><strong>Step 9</strong>
+If the sensor is new, Trio shows the warmup screen. You get no glucose readings, alerts, or alarms until warmup ends. Tap "Done".</p>
+<p>Warmup takes 2 hours for Dexcom G6 and Dexcom ONE, and 50 minutes for an <a href="#anubis-transmitters">Anubis</a> transmitter. The <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr> settings screen and the home screen show how much warmup time is left. Trio only knows that a transmitter is an Anubis in Direct mode. When Trio listens to the Dexcom app, it may show a 2-hour countdown for an Anubis, but readings start as soon as the transmitter reports that warmup is over.</p>
+<div class="admonition warning">
+<p class="admonition-title">Do not dose from early readings</p>
+<p>Trio shows this caution on the warmup screen: do not make insulin decisions from the first readings after warmup, or from readings that do not match how you feel. Use a fingerstick meter instead, and follow the instructions of your care team.</p>
+</div>
+<p><strong>Step 10</strong>
 Continue to <a href="../smart-watch/">Connect Watch</a> <em>OR</em> return to <a href="../../../new-user-setup/">New User Setup</a></p>
+<h4 id="changing-sensors-and-transmitters">Changing sensors and transmitters<a class="headerlink" href="#changing-sensors-and-transmitters" title="Link to this section for reference">¶</a></h4>
+<p>Open <code>Settings</code> &gt; <code>Devices</code> &gt; <code>Continuous Glucose Monitor</code> and tap "Dexcom G6 / ONE".</p>
+<ul>
+<li><strong>New sensor (Direct mode):</strong> tap "Stop Sensor Session" if the old session is still running, then tap "Pair New Sensor" and enter the new sensor code. A stopped session cannot be restarted.</li>
+<li><strong>New sensor (listening to the Dexcom app):</strong> start and stop the sensor in the Dexcom app. Trio will automatically pick it up.</li>
+<li><strong>New transmitter:</strong> tap "Transmitter Details", then "Pair New Transmitter", and enter the new transmitter ID. You do not need to delete the <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr> first. In Direct mode, the current sensor session ends, because the session is stored on the transmitter.</li>
+<li><strong>Switch between the two modes:</strong> tap "Transmitter Details" and use the "Passive Mode" switch. Before you switch to Direct mode, close the Dexcom app and turn off its Bluetooth access, or delete the app.</li>
+<li><strong>Delete <abbr title="continuous glucose monitor, wearable medical device that measures and reports glucose in interstitial fluid">CGM</abbr>:</strong> Trio stops reading from the transmitter. The sensor session continues on the transmitter.</li>
+</ul>
+<h4 id="anubis-transmitters">Anubis Transmitters<a class="headerlink" href="#anubis-transmitters" title="Link to this section for reference">¶</a></h4>
+<p>An Anubis is a Dexcom G6 transmitter that has been modified by a third party, not by Dexcom. It reports a transmitter lifetime of 180 days instead of the standard 90 days. Trio recognizes it automatically when it connects in Direct mode. You do not need to set anything up. Under "Transmitter Details", the model shows as "Anubis".</p>
+<p>With an Anubis, Trio:</p>
+<ul>
+<li>uses a 50-minute warmup instead of 2 hours</li>
+<li>lets you choose how long a sensor session lasts, from 10 to 60 days</li>
+<li>offers a third choice, "Anubis Extra", in the "Bluetooth Channel" setting under "Transmitter Details". This channel is still in test. If readings stop, change back to "Phone App".</li>
+</ul>
+<div class="admonition warning">
+<p class="admonition-title">Modified transmitters and extended sensor wear</p>
+<p>Dexcom does not support modified transmitters or wearing a G6 sensor longer than 10 days. Sensor readings can drift the longer you wear a sensor. If a reading does not match how you feel, check it with a fingerstick meter before you make any treatment decision. Talk with your care team before you extend sensor wear. This page is not medical advice.</p>
+</div>
+<h5 id="changing-the-sensor-lifetime">Changing the Sensor Lifetime<a class="headerlink" href="#changing-the-sensor-lifetime" title="Link to this section for reference">¶</a></h5>
+<p>The sensor lifetime is called "Session Length" in Trio. The row only appears for an Anubis transmitter in Direct mode. When Trio listens to the Dexcom app, Trio uses the standard 10 days.</p>
+<ol>
+<li>Open <code>Settings</code> &gt; <code>Devices</code> &gt; <code>Continuous Glucose Monitor</code> and tap "Dexcom G6 / ONE".</li>
+<li>Tap "Session Length". The default is 10 days.</li>
+<li>Turn the wheel to a value from 10 to 60 days, then tap "Save".</li>
+</ol>
+<p align="center"><a class="glightbox" data-desc-position="bottom" data-height="auto" data-type="image" data-width="auto" href="../img/dexcom_g6_session_length.png"><img alt="Session Length" src="../img/dexcom_g6_session_length.png" width="300px"/></a></p>
+<p>The new length also applies to the sensor you are wearing now, and Trio shows its new end date before you save. If you choose a length that puts the end in the past, Trio asks you to confirm with "Save Anyway". The current sensor then shows as expired at once, and you get its expiry alerts right away.</p>
+<div class="admonition info">
+<p class="admonition-title">What Session Length does and does not change</p>
+<p>Session Length sets when Trio shows the sensor as expired and when it sends the sensor expiry alerts. It does <strong>not</strong> stop the session on the transmitter. If the transmitter keeps sending readings after the end date, Trio keeps receiving them and keeps using them, and shows "Sensor Expired" with a reminder to replace the sensor. To end the session, tap "Stop Sensor Session".</p>
+</div>
+<h5 id="transmitter-battery">Transmitter Battery<a class="headerlink" href="#transmitter-battery" title="Link to this section for reference">¶</a></h5>
+<p>An Anubis can run much longer than a standard transmitter, so check its battery from time to time. On the "Dexcom G6 / ONE" settings screen, the "Battery" row in the "Transmitter" section shows <strong>Normal</strong>, <strong>Low</strong>, or <strong>Replace Now</strong>. Tap it to see Voltage A, Voltage B, resistance, temperature, and when Trio last checked.</p>
+<p>Voltage B is the number to watch, because it runs down first and decides whether the transmitter can finish a sensor session. In Direct mode, Trio reads the battery about every 2 hours. The row appears after the first reading. When Trio listens to the Dexcom app, the battery row may not appear.</p>
+<p>The battery in an Anubis can be replaced, so a low battery does not mean you need a new transmitter. Trio's on-screen messages are written for standard transmitters and say to replace or order a new transmitter.</p>
+<table>
+<thead>
+<tr>
+<th>Voltage B</th>
+<th>What Trio shows</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Above 2750 mV</td>
+<td>Normal</td>
+<td>Nothing</td>
+</tr>
+<tr>
+<td>2750 mV or lower</td>
+<td>Low</td>
+<td>Plan a battery replacement. A standard transmitter should last until the end of your current sensor, but a long Anubis session may not.</td>
+</tr>
+<tr>
+<td>2700 mV or lower</td>
+<td>Replace Now, plus a "Transmitter Battery Very Low" warning</td>
+<td>Readings can be missing or late, and the transmitter may stop at any time, even during a session. Replace the battery as soon as possible. If readings stop, use a fingerstick meter.</td>
+</tr>
+</tbody>
+</table>
+<h4 id="calibration-direct-mode">Calibration (Direct mode)<a class="headerlink" href="#calibration-direct-mode" title="Link to this section for reference">¶</a></h4>
+<p>With a sensor code, the G6 is factory calibrated and does not need calibrations. In Direct mode, the settings screen has a "Calibrate" row that becomes available after warmup. Before you calibrate, Trio shows its guidance. Read it first.</p>
+<p align="center"><a class="glightbox" data-desc-position="bottom" data-height="auto" data-type="image" data-width="auto" href="../img/dexcom_g6_before_calibrate.png"><img alt="Before You Calibrate" src="../img/dexcom_g6_before_calibrate.png" width="32%"/></a>
+<a class="glightbox" data-desc-position="bottom" data-height="auto" data-type="image" data-width="auto" href="../img/dexcom_g6_how_to_calibrate.png"><img alt="How to Calibrate" src="../img/dexcom_g6_how_to_calibrate.png" width="32%"/></a>
+<a class="glightbox" data-desc-position="bottom" data-height="auto" data-type="image" data-width="auto" href="../img/dexcom_g6_after_calibrate.png"><img alt="After You Calibrate" src="../img/dexcom_g6_after_calibrate.png" width="32%"/></a></p>
+<p>When Trio listens to the Dexcom app, calibrate in the Dexcom app.</p>
+<h4 id="read-on-apple-watch">Read on Apple Watch<a class="headerlink" href="#read-on-apple-watch" title="Link to this section for reference">¶</a></h4>
+<p>When a paired Apple Watch has the Trio watch app installed, the settings screen shows a "Read on Apple Watch" switch. When it is on, the watch connects to the transmitter on its own Bluetooth channel and keeps getting readings when your phone is out of range. The watch only reads glucose. You start, stop, and calibrate sessions on the phone.</p>
+<p>Read the on-screen warning before you tap "Turn On": depending on the channel the watch uses, a Dexcom receiver or a pump that gets glucose from the same transmitter can lose its connection and get no readings.</p>
+<p>The watch shows the readings it takes itself and uses them for its own glucose alarms, but it does <strong>not</strong> send them to Trio on the iPhone, so Trio does not dose from them.</p>
+<p>If you turn on "Upload Watch Readings to <abbr title="a personal website used to view your glucose and diabetes management data.">Nightscout</abbr>" (<code>Settings</code> &gt; <code>Devices</code> &gt; <code>Smart Watch</code> &gt; <code>Apple Watch</code>, off by default), the watch uploads its readings to <a href="../../services/nightscout/"><abbr title="a personal website used to view your glucose and diabetes management data.">Nightscout</abbr></a> while your iPhone is not getting readings, so your followers still see them. The watch needs internet for this, through your iPhone, Wi-Fi or cellular.</p>
 <hr/>
 <h3 id="dexcom-g7-one">Dexcom G7 / ONE+<a class="headerlink" href="#dexcom-g7-one" title="Link to this section for reference">¶</a></h3>
 <p>As long as the Dexcom G7 or ONE+ app is installed on the same phone, Trio can intercept its glucose readings. When a new G7 or ONE+ sensor is paired to the Dexcom app, Trio will automatically start reading it.</p>
