@@ -9,7 +9,7 @@ The companion app shows the loop status and current insulin and carbs onboard.
 It also lets you add carbs, do a manual bolus, and set a temporary target.
 However, the companion app only serves as a remote control for the iPhone app; connection to the CGM and pump is still done through your iPhone, and you will have to bring it with you.
 
-Apple Watch Series 3 and newer are supported.  
+Trio needs watchOS 10.6 or newer. Apple Watch Series 4 and newer, and all Apple Watch SE and Ultra models, can run it.  
 Newer versions of the Apple Watch have better battery life and support an always-on display.
 
 ### Confirm Bolus Faster
