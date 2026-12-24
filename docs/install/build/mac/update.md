@@ -77,16 +77,8 @@ On the other hand, you may need to delete the provisioning profiles or saved Xco
 
 You can delete your provisioning profiles by copying this command and pasting it into any terminal. This does not affect any build you currently have on your phone - this just forces your current computer to generate a new one next time you build with *Xcode*.
 
-* For those using *Xcode 16* or newer:
-
-``` { .bash .copy title="Copy and Paste to manually remove Xcode 16 Provisioning Profiles on your computer" }
+``` { .bash .copy title="Copy and Paste to manually remove Provisioning Profiles on your computer" }
 rm ~/Library/Developer/Xcode/UserData/Provisioning\ Profiles/*.mobileprovision
-```
-
-* For those using *Xcode 15* or older:
-
-``` { .bash .copy title="Copy and Paste to manually remove Xcode 15 Provisioning Profiles on your computer" }
-rm ~/Library/MobileDevice/Provisioning\ Profiles/*.mobileprovision
 ```
 
 ### Delete Derived Data
@@ -156,7 +148,7 @@ Here are the different steps you need to follow when doing the Direct Download i
     - Examine the menus (on my computer there are buttons across the top)
     - Click on Applications
     - Look at the available applications, which should include one or more Xcode version
-    - Scroll down until you find the item you want (for example, Xcode 15.4 or Xcode 16)
+    - Scroll down until you find the item you want (for example, Xcode 26.6 or Xcode 27)
     - Click on View Details and click on the Download button for the "xip" file
 2. Wait for Download to complete
 3. Expand the file by clicking on it in Finder
