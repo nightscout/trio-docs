@@ -49,8 +49,6 @@ Eros pods communicate by radio signals that an iPhone cannot use. You also need 
 
 ### Sooil Dana pumps
 
-**Every Dana pump has built-in BLE communications. Therefore, no RileyLink-compatible device is needed to use Dana-i / DanaRS-v3 with the *Trio* app.**
-
 #### Dana-i
 
 The Dana-i is the latest and greatest from the Korean pump manufacturer *Sooil*, released in 2020. In the app, choose "Dana-i/i2" for a Dana-i or the newer Dana-i2.
@@ -60,8 +58,8 @@ The Dana-i is the latest and greatest from the Korean pump manufacturer *Sooil*,
 
 #### DanaRS
 
-The DanaRS was first released in 2002, with firmware version v1, which is not supported at this time. Only firmware version v3 and onwards are supported with the *Trio* app.
-[Check here](https://loopkit.github.io/loopdocs/loop-3/add-pump/#dana-i-danars-v3) to see how to check your firmware version. If you do have v1, though, please reach out to the Trio development team if you're interested in helping v1 get supported by running some tests.
+The first DanaRS pumps have firmware version v1, which is not supported at this time. Only firmware version v3 and onwards are supported with the *Trio* app.
+[Check here](https://loopkit.github.io/loopdocs/setup/add-pump/#check-dana-pump-version) to see how to check your firmware version. If you do have v1, though, please reach out to the Trio development team if you're interested in helping v1 get supported by running some tests.
 
 ![DanaRS-v3](img/danars.png){width="250"}
 {align="center"}
@@ -70,9 +68,6 @@ The DanaRS was first released in 2002, with firmware version v1, which is not su
 
 !!! info "Supported Medtrum Models"
     Both the 200U (MD0201, MD0202 & MD8201) and 300U (MD8301) versions are supported.
-
-**Every Medtrum patch pump has built-in BLE communications. Therefore, no RileyLink-compatible device is needed to use Medtrum patch pump with the *Trio* app.**
-
 
 The Medtrum patch pump is the second tubeless pump option available to the *Trio* app.
 The patch pump is 13.8gram, 40.5mm X 31.5mm x 11.5mm, making it the smallest and most discreet patch pump on the market as of now.
@@ -94,7 +89,7 @@ There are a number of Medtronic insulin pumps manufactured between 2006 – 2012
 * Medtronic Worldwide Veo 554 or 754 (firmware 2.6A or lower)
 * Medtronic Canadian/Australian Veo 554 or 754 (firmware 2.7A or lower)
 
-If you have one of the pumps listed above, you are good to go on Trio! Congrats!
+If you have one of the pumps listed above, you can use it with Trio. You also need a RileyLink, OrangeLink, or EmaLink, a small device that you keep near you so your iPhone can talk to the pump.
 
 #### Medtronic Pump Model
 
@@ -208,17 +203,19 @@ Medtronic will not typically sell pump supplies directly to customers who have y
 !!! warning "New in Trio 1.1.0"
     Trio's Tandem Mobi pump driver has had less real-world use than the other pump drivers. We encourage anyone interested in using the Tandem Mobi with Trio to read [these FAQs](https://nightscout.github.io/tandem-mobi/open-beta.html) first.
 
-!!! info "Known Limitations"
-    * The Tandem Mobi pump will either vibrate or beep every 5 minutes when using Trio, Loop, or AndroidAPS. This is a hard technical limitation due to the current behavior of the pump which open-source developers cannot bypass at this time. The pump either makes an audible beep or a vibration (which you choose is user-configurable) in response to every Temp Basal, Bolus, or other insulin-delivery command. During testing, some users found the vibration motor to be more audible than the beep, which can be partially muffled through clothing and device placement. We are hopeful that a future pump software release will give users the ability to turn this off.
+!!! info "The Mobi beeps or vibrates about every 5 minutes"
+    The pump makes a sound or vibrates each time Trio changes your insulin delivery. You can choose which, but you cannot turn both off. This comes from the pump itself, so it is the same with Loop and AndroidAPS.
 
-The Tandem Mobi uses Bluetooth, so it connects directly to the phone and does not require a RileyLink or similar device. Trio talks to the pump directly. It does not go through the Tandem mobile app.
+    Some testers found the vibration louder than the beep. Wearing the pump under clothing can muffle the beep a little.
 
-Things to know before you choose a Tandem Mobi for Trio:
+Trio connects to the Mobi over Bluetooth, so you do not need the Tandem app.
 
-* **You need the Mobi charging pad to pair.** Pairing with Trio only works while the pump is on its charging pad. You will also need the charging pad any time you have to pair again, for example after deleting the pump from Trio or moving to a new phone. Keep the charging pad where you can get to it.
-* **You need the pump's 6-digit pairing code (PIN).** It is printed on the inside of the cartridge area of the pump, labeled "PIN".
-* **The pump can only be paired with one app.** Before pairing with Trio, the pump must be unpaired from any other app (including the Tandem mobile app) and removed from the iPhone's saved Bluetooth device list.
-* **Trio turns Control-IQ off.** Control-IQ is Tandem's own automated insulin delivery algorithm that runs on the pump. If Control-IQ is on when you pair, Trio tells you and turns it off during setup, so that Trio's algorithm controls insulin delivery instead. The two algorithms are not used at the same time.
-* **Recalled pumps cannot be used.** If Trio recognizes the pump's serial number as part of an FDA Class 1 device recall, setup stops and that pump cannot be used with Trio.
+Before you choose a Mobi for Trio:
+
+* **Charging pad:** you need it every time you pair the pump, including after you delete the pump from Trio or move to a new phone.
+* **Pairing code:** you need the 6-digit PIN printed inside the pump's cartridge area.
+* **One app only:** unpair the pump from any other app, including Tandem's, before you pair it with Trio.
+* **Control-IQ:** Trio turns off Tandem's own automated insulin delivery during setup, because only one algorithm can control the pump at a time.
+* **Recalled pumps:** Trio will not set up a pump it recognizes as part of an FDA Class 1 recall.
 
 See [Tandem Mobi setup](../../../../configuration/settings/devices/pump.md#tandem-mobi) for step-by-step pairing instructions.

@@ -16,7 +16,7 @@
 - US Libre 1 10-day sensors (via transmitters)
 - US Libre 1 14-day sensors (via transmitters)
 - International Libre 1 sensors (via transmitters)
-- European Libre 2 / 2 Plus sensors (via transmitters)
+- Some European Libre 2 / 2 Plus sensors (via transmitters)
 - Libre 2 / 2 Plus sensors from all regions (direct via Bluetooth)
 <!--include-markdown-supported-freestyle-sensors-end-->
 
@@ -36,8 +36,8 @@
 |Libre 1|US|14 days|✅ Yes|Transmitter|
 |Libre 1|International (non US, non EU)|14 days|✅ Yes|Transmitter|
 |Libre 1|Europe|14 days|✅ Yes|Transmitter|
-|Libre 2|All regions|14 days|✅ Yes|Bluetooth|
-|Libre 2 Plus|All regions|15 days|✅ Yes|Bluetooth|
+|Libre 2|All regions|14 days|✅ Yes|Bluetooth (some European sensors also via transmitter)|
+|Libre 2 Plus|All regions|15 days|✅ Yes|Bluetooth (some European sensors also via transmitter)|
 |Libre 3|All regions|14 days|✅ Yes|Bluetooth|
 |Libre 3 Plus|All regions|15 days|✅ Yes|Bluetooth|
 |FreeStyle Libre Pro|All regions|14 days|❌ **No**|N/A|

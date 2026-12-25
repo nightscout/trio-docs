@@ -42,8 +42,8 @@ See [Dexcom G6 / ONE setup](../../../../configuration/settings/devices/cgm.md#de
 
 Trio offers two ways to get readings:
 
-- **Pair the sensor directly.** Trio connects to the sensor itself, using the 4-digit pairing code printed on the sensor applicator, and the Dexcom app is not needed. The Dexcom G7, ONE+, or Stelo app must be removed from the phone (deleted or offloaded) and stay off, because a sensor works with only one app at a time. Trio then issues the glucose and sensor alerts, and can upload to Dexcom Share so followers keep seeing your glucose in the Dexcom Follow app.
-- **Use with the Dexcom app instead.** Trio reads from the Dexcom app on the same phone, as earlier versions of Trio did. The Dexcom app must stay installed. When a new sensor is started in the Dexcom app, Trio automatically starts reading it.
+- **Pair the sensor directly.** Trio connects to the sensor itself, using the 4-digit pairing code printed on the sensor applicator. The Dexcom G7, ONE+, or Stelo app must be removed from the phone and stay off, because a sensor works with only one app at a time. Trio can upload to Dexcom Share, so followers keep seeing your glucose in the Dexcom Follow app.
+- **Use with the Dexcom app instead.** Trio reads from the Dexcom app on the same phone, which must stay installed.
 
 See [Dexcom G7 / ONE+ / Stelo setup](../../../../configuration/settings/devices/cgm.md#dexcom-g7-one-stelo) for the steps.
 
@@ -56,7 +56,7 @@ See [Dexcom G7 / ONE+ / Stelo setup](../../../../configuration/settings/devices/
 {align="center"}
 
 !!! warning "Stelo is labeled for people who do not use insulin"
-    Dexcom sells Stelo over the counter and labels it for adults who do not use insulin. Talk with your care team before using Stelo readings for automated insulin delivery. If you pair the sensor directly, the Stelo app has to be removed from the phone and its alerts will not reach you, so set up Trio's own [Glucose Alarm Limits](../../../../configuration/settings/notifications/trio-notifications.md#glucose-alarm-limits).
+    Dexcom sells Stelo over the counter and labels it for adults who do not use insulin. Talk with your care team before using Stelo readings for automated insulin delivery.
 
 Stelo works with both options described [above](#dexcom-g7-one).
 
@@ -73,7 +73,7 @@ The Glucose Simulator adds artificial CGM readings to the screen so you can see 
 ![FreeStyle Libre 2 sensor](img/libre-1-2.png){width="300"}
 {align="center"}
 
-Libre 2 and Libre 2 Plus sensors connect directly to Trio. Libre 1 sensors need a third-party transmitter. Trio cannot start these sensors, so you start them outside Trio first. See [FreeStyle Libre 1 / 2 / 2 Plus setup](../../../../configuration/settings/devices/cgm.md#freestyle-libre-1-2-2-plus) for the steps.
+Libre 2 and Libre 2 Plus sensors connect directly to Trio. Libre 1 sensors need a third-party transmitter, which also works with some European Libre 2 and Libre 2 Plus sensors. Trio cannot start these sensors, so you start them outside Trio first. See [FreeStyle Libre 1 / 2 / 2 Plus setup](../../../../configuration/settings/devices/cgm.md#freestyle-libre-1-2-2-plus) for the steps.
 For Libre 3 and Libre 3 Plus sensors, see [FreeStyle Libre 3 / 3 Plus](#freestyle-libre-3-3-plus).
 
 !!! info "Libre 2 Direct not supported with a FREE Apple Developer Account"

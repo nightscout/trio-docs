@@ -89,6 +89,10 @@ Select your Pod type and tap "Confirm Pod Type".
 
 </div>
 
+!!! warning "When you fill and pair a Pod"
+    - Do not put more than 200 units in the Pod. An overfilled Pod can fail right after priming.
+    - Keep your phone close to the Pod while it pairs and while the cannula is inserted, until Trio shows that each step is finished. With Omnipod Classic, keep your RileyLink, OrangeLink, or EmaLink close too.
+
 Be sure to select the correct Pod type in Step 7, or Trio will not be able to communicate with the Pod. Then continue with the steps for your Pod:
 
 - [Omnipod Classic (Eros)](#omnipod-classic-eros)
@@ -242,12 +246,24 @@ Setup complete! Tap "Finish Setup".
 
 </div>
 
+!!! info "Some Omnipod 5 Pods cannot be fully silenced"
+    Newer Omnipod 5 Pods have a black circle with "R1" on the box and on the Pod's cover. If you turn on "Silence Pod" in Trio, these Pods still beep for alerts, such as when the Pod is about to expire or is low on insulin.
+
 **Step 14**
 Continue to [Connect CGM](cgm.md) _OR_ return to [New User Setup](../../new-user-setup.md)
 
 - - -
 
 ### Dana
+
+!!! warning "If your phone loses contact with the pump during a bolus"
+    If your phone moves out of range or Trio closes during a bolus, the pump keeps delivering it. You can no longer stop it in Trio, so **cancel it on the pump itself**.
+
+    Trio counts the whole bolus as insulin on board (IOB), even if you cancel part of it on the pump. Compare Trio's History with the history on your pump afterwards.
+
+!!! warning "Start every basal rate on the full hour"
+    Check your [Basal Rates](../therapy/basal-rates.md) in Trio before you add the pump. If an entry starts on the half hour, such as 06:30, the pump keeps running the rate before it for the rest of the day, and Trio does not tell you.
+
 <div class="filmstrip" markdown>
 
 <div markdown>
@@ -282,7 +298,7 @@ Choose your insulin delivery speed and tap "Continue".
 ![Dana found pumps](img/5_dana_pairing.png){ data-gallery="dana" }
 
 **Step 7**
-Select your pump from the list of found pumps.
+Select your pump from the list of found pumps. Accept the connection on the pump, then type the code it shows into your iPhone. A DanaRS shows two codes.
 </div>
 
 </div>
@@ -295,6 +311,12 @@ Continue to [Connect CGM](cgm.md) _OR_ return to [New User Setup](../../new-user
 ### Medtrum Nano
 
 You need the pump base (the reusable part) and a new reservoir patch.
+
+!!! danger "Check that the patch matches your pump base"
+    Compare the REF number on the patch with the REF number on the pump base before you connect them, every time you change the patch. The first 3 digits must be the same. Do not use a patch that does not match.
+
+!!! warning "Do not use the EasyPatch app and Trio at the same time"
+    Only one app can control the pump base. If you used it with EasyPatch, remove the pump base from that app before you add it to Trio.
 
 !!! info "Before you choose the Patch Settings"
     - "Max hourly insulin" and "Max daily insulin" are limits that are saved to the pump. The numbers you see at first are the app's defaults, not recommendations. Discuss suitable values with your care team.
@@ -327,7 +349,7 @@ Enter or scan the serial number of your pump base, then tap "Save and continue".
 ![Medtrum Fill and Prime the Patch](img/4_medtrum_priming.png){ data-gallery="medtrum" }
 
 **Step 6**
-Connect the pump base to a new patch and fill the patch with at least 70 units of insulin. Press the needle button, then tap "Start priming". Do not attach the patch to your body yet.
+Connect the pump base to a new patch and fill the patch with at least 70 units of insulin. Press the needle button, then tap "Start priming". Priming takes about 3 minutes, so do not cancel it. Do not attach the patch to your body yet.
 </div>
 
 <div markdown>
@@ -345,6 +367,17 @@ Continue to [Connect CGM](cgm.md) _OR_ return to [New User Setup](../../new-user
 - - -
 
 ### Medtronic
+
+!!! warning "Trio replaces settings on your pump"
+    During setup, Trio replaces the standard basal rates, maximum basal rate, maximum bolus, and clock on your pump with its own. If you want to keep the pump's rates, write them down first.
+
+Prepare your pump before you add it to Trio. The names of the menus differ between models, so check your pump's user guide if you cannot find a setting.
+
+- **Patterns:** turn them off in the basal menu.
+- **Temp basal type:** choose units per hour ("Insulin Rate (U/hr)"), not percent.
+- **Remote devices:** turn them on in the Utilities menu and enter any 6-digit ID except all zeros, such as 010101. On x23 and x54 pumps, look under "Connect Devices", then "Remotes".
+- **Maximum basal rate and maximum bolus:** set them at least as high as the limits in Trio.
+- **Square or dual wave bolus:** cancel it if one is running.
 
 <div class="filmstrip" markdown>
 
@@ -371,7 +404,12 @@ Enter your pump region, pump color, and 6-digit pump ID. Then tap "Connect", whi
 
 </div>
 
-**Step 6**
+If Trio shows "Max setting exceeded", raise the maximum basal rate and maximum bolus on the pump to at least the limits in Trio, then tap "Connect" again. You can also get this message if Trio has a basal rate that your pump cannot deliver. For example, x15 and x22 pumps cannot deliver rates like 0.025 or 0.075 U/hr.
+
+**Step 6 (x23 and x54 pumps only)**
+If Trio shows the "Pump Broadcasts" screen, open the main menu on your pump and go to "Utilities", "Connect Devices", then "Other Devices". Turn it on and select "Find Device", then tap "Continue" in Trio.
+
+**Step 7**
 Continue to [Connect CGM](cgm.md) _OR_ return to [New User Setup](../../new-user-setup.md)
 
 - - -
@@ -381,7 +419,7 @@ Continue to [Connect CGM](cgm.md) _OR_ return to [New User Setup](../../new-user
 Read the [Tandem Mobi requirements and known limitations](../../../install/build/requirements/devices/pump.md#tandem-mobi) before you start.
 
 !!! info "Before you start"
-    - Have the Mobi **charging pad** plugged in and within reach. Pairing only works while the pump is on the pad.
+    - Have the Mobi **charging pad** plugged in and within reach. You place the pump on it to start pairing, then pick the pump up when Trio asks you to.
     - Find the pump's **6-digit pairing code**. It is printed on the inside of the cartridge area, labeled "PIN".
     - Unpair the pump from any other app and remove it from your iPhone's saved Bluetooth devices (iOS Settings, Bluetooth, tap the pump, choose "Forget").
     - Check that the basal rates and the maximum basal and bolus limits in Trio are the ones you want to use. Trio saves them to the pump at the end of setup.
@@ -420,8 +458,10 @@ Enter the pump's 6-digit pairing code and tap "Pair". This can take up to 60 sec
 **Step 8**
 If Trio shows the "Load Pump History" screen, choose whether Trio should count the insulin this pump delivered in the past 6 hours.
 
-!!! warning "Insulin already delivered"
-    If the pump delivered insulin in the last few hours and you choose "Do Not Load", Trio's insulin on board (IOB) will be lower than the insulin that is really active, and Trio may recommend or deliver more insulin than it otherwise would. If you load the history, check what was imported afterwards under "Treatments" in Trio's History.
+!!! warning "Count only insulin that went into your body"
+    If you were not wearing this pump during those 6 hours, for example because you used a different pump, choose "Do Not Load". Otherwise, Trio may count insulin you never received and give you too little.
+
+    If you were wearing this pump and you choose "Do Not Load", Trio's insulin on board (IOB) will be lower than the insulin that is really active, and Trio may recommend or deliver more insulin than it otherwise would. If you load the history, check what was imported afterwards under "Treatments" in Trio's History.
 
 **Step 9**
 Keep the pump near your phone while Trio turns off Control-IQ, if it is on, and saves your basal rates and delivery limits to the pump. Then tap "Finish".

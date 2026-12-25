@@ -65,7 +65,7 @@ Trio can get readings from a Dexcom G6 or Dexcom ONE transmitter in two ways. Yo
 !!! warning "In Direct mode, the Dexcom app must not be connected"
     If both apps are connected to the transmitter, they interfere with each other and you can lose readings. Without the Dexcom app:
 
-    - The Dexcom app's alerts will not reach you. Review Trio's own [Glucose Alarm Limits](../notifications/trio-notifications.md#glucose-alarm-limits) first.
+    - The Dexcom app's alerts will not reach you. Review Trio's own [Glucose Alarm Limits](../notifications/trio-notifications.md#glucose-alarm-limits) first. Trio's alerts about the sensor itself, such as signal loss, make no sound.
     - Dexcom Follow and Clarity stop getting readings. Followers can use [Nightscout](../services/nightscout.md) instead.
 
 <div class="filmstrip" markdown>
@@ -176,10 +176,9 @@ Trio can connect to the sensor directly, so the Dexcom app is not needed, or it 
 | Dexcom Share / Follow / Clarity | Trio can upload to Dexcom Share (optional sign-in), but nothing reaches Clarity | The Dexcom app uploads, as usual |
 
 !!! warning "In direct mode, alerts come from Trio"
-    The Dexcom app's alerts will not reach you, and your Dexcom alert settings are not carried over. Before you rely on Trio's alerts, review your [Glucose Alarm Limits](../notifications/trio-notifications.md#glucose-alarm-limits) and check that iOS lets Trio's notifications through.
+    A sensor works with only one app at a time. While it is paired directly to Trio, do not let the Dexcom G7, ONE+, or Stelo app use it.
 
-!!! warning "A sensor works with only one app at a time"
-    In direct mode, Trio is the only app talking to the sensor. Do not let the Dexcom G7, ONE+, or Stelo app use the sensor while it is paired directly to the Trio app.
+    The Dexcom app's alerts will not reach you, and your Dexcom alert settings are not carried over. Before you rely on Trio's alerts, review your [Glucose Alarm Limits](../notifications/trio-notifications.md#glucose-alarm-limits) and check that iOS lets Trio's notifications through.
 
 !!! warning "Stelo is labeled for people who do not use insulin"
     Dexcom sells Stelo over the counter and labels it for adults who do not use insulin. Talk with your care team before using Stelo readings for automated insulin delivery.
@@ -250,11 +249,11 @@ G7, ONE+, and Stelo sensors are factory calibrated and do not need calibrating. 
 - - -
 
 ### FreeStyle Libre 1 / 2 / 2 Plus
-Use this option to connect a Libre 2 or Libre 2 Plus sensor directly to Trio, or a Libre 1 sensor through a third-party transmitter. For Libre 3 and Libre 3 Plus sensors, see [FreeStyle Libre 3 / 3 Plus](#freestyle-libre-3-3-plus) instead.
+Use this option to connect a Libre 2 or Libre 2 Plus sensor directly to Trio, or a Libre 1 sensor through a third-party transmitter. Some European Libre 2 and Libre 2 Plus sensors also work through a transmitter. For Libre 3 and Libre 3 Plus sensors, see [FreeStyle Libre 3 / 3 Plus](#freestyle-libre-3-3-plus) instead.
 
 Trio cannot start these sensors. Start a Libre 1 sensor with the Libre app or reader, and wait for its warmup to end before you continue.
 
-For every new Libre 2 or Libre 2 Plus sensor:
+For every new Libre 2 or Libre 2 Plus sensor you connect directly:
 
 1. Start the sensor with the Libre app.
 1. Before the warmup ends, find the Libre app in the iPhone's `Settings` and turn off its Bluetooth access.
@@ -262,7 +261,7 @@ For every new Libre 2 or Libre 2 Plus sensor:
 1. Continue with the steps below.
 
 !!! warning "The Libre app's alarms will not reach you"
-    Keep Bluetooth off for the Libre app for as long as Trio reads the sensor directly. The sensor connects to only one app at a time, so Trio can lose its readings if the Libre app connects. Set up Trio's own [Glucose Alarm Limits](../notifications/trio-notifications.md#glucose-alarm-limits) before you rely on this CGM.
+    Keep Bluetooth off for the Libre app for as long as Trio reads the sensor directly. The sensor connects to only one app at a time, so Trio can lose its readings if the Libre app connects. If it connects after the warmup, you may not be able to use that sensor with Trio at all. Set up Trio's own [Glucose Alarm Limits](../notifications/trio-notifications.md#glucose-alarm-limits) before you rely on this CGM.
 
 <div class="filmstrip" markdown>
 
@@ -270,7 +269,7 @@ For every new Libre 2 or Libre 2 Plus sensor:
 ![Libre Setup](img/1_libre_setup.png){ data-gallery="libre" }
 
 **Step 3**
-Tap "Libre 2 Direct" to use Libre 2 or Libre 2 Plus sensors, or "Bluetooth Transmitters" to use Libre 1 sensors with a Miao Miao or other third-party transmitter.
+Tap "Libre 2 Direct" to use Libre 2 or Libre 2 Plus sensors, or "Bluetooth Transmitters" to use a sensor with a Miao Miao or other third-party transmitter.
 </div>
 
 <div markdown>
@@ -283,13 +282,15 @@ Tap "Pair Sensor", then hold the top of your phone against the sensor until a ch
 <div markdown>
 ![Libre 1 Setup](img/2_libre1_bluetooth_transmitter.png){ data-gallery="libre" }
 
-**Step 4 (Bluetooth Transmitters, Libre 1)**
+**Step 4 (Bluetooth Transmitters)**
 Select your third-party transmitter from the list of found devices and tap "Save".
 </div>
 
 </div>
 
 The first time you pair a Libre 2 or Libre 2 Plus sensor from outside Europe, your phone needs an internet connection. If Trio says the keys for the sensor are not available, connect to the internet and scan again.
+
+If pairing a Libre 2 or Libre 2 Plus sensor fails several times in a row, stop and wait at least 5 minutes before you try again. Too many attempts in a short time can make the sensor stop responding for a while.
 
 **Step 5**
 Continue to [Connect Watch](smart-watch.md) _OR_ return to [New User Setup](../../new-user-setup.md)
@@ -299,10 +300,9 @@ Continue to [Connect Watch](smart-watch.md) _OR_ return to [New User Setup](../.
 ### FreeStyle Libre 3 / 3 Plus
 
 !!! warning "Only one app can read the sensor"
-    Pair a new sensor that you have not started in another app. A sensor you start in Trio can no longer be read by the FreeStyle Libre 3 app, and a sensor you already started in the FreeStyle Libre 3 app cannot be paired to Trio.
+    Pair a new sensor that you have not started in another app. A sensor you already started in the FreeStyle Libre 3 app cannot be paired to Trio.
 
-!!! warning "The FreeStyle Libre 3 app's alarms will not reach you"
-    Set up Trio's own [Glucose Alarm Limits](../notifications/trio-notifications.md#glucose-alarm-limits) before you rely on this CGM, and consider a remote monitoring option such as Nightscout so someone else can see a low or high that you miss.
+    A sensor you start in Trio can no longer be read by the FreeStyle Libre 3 app, so that app's alarms will not reach you. Set up Trio's own [Glucose Alarm Limits](../notifications/trio-notifications.md#glucose-alarm-limits) before you rely on this CGM, and consider a remote monitoring option such as Nightscout so someone else can see a low or high that you miss.
 
 !!! warning "Wait until warm-up is completed"
     A newly started sensor warms up for about 60 minutes and reports no glucose during that time. Trio shows the remaining warm-up time on the home screen.
@@ -386,6 +386,17 @@ Put your Eversense transmitter in pairing mode by pressing its button 3 times, a
 
 **Step 6**
 Continue to [Connect Watch](smart-watch.md) _OR_ return to [New User Setup](../../new-user-setup.md)
+
+#### Calibrating, charging, and sharing
+
+Open `Settings` > `Devices` > `Continuous Glucose Monitor` and tap your CGM.
+
+- **Calibrating:** "Next calibration in" shows when the next calibration is due. The Eversense 365 needs one a week after its first two weeks. Take a fingerstick when your glucose is steady, then tap "Calibrate transmitter" and enter the value.
+- **Charging:** check the battery level on the same screen and charge the transmitter often, for example at the same time each day.
+- **Sharing:** tap "DMS Settings" to upload your readings to Eversense and invite followers to the Eversense NOW app. Some readings may not be uploaded, so do not rely on this as the only way for someone to follow you.
+
+!!! warning "Readings stop if a calibration is late"
+    If you miss a calibration by more than a day, the transmitter stops sending glucose readings, and Trio cannot adjust insulin delivery without them. If you wait too long, you have to do 4 fingerstick calibrations to start again.
 
 - - -
 
