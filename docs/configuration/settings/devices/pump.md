@@ -3,10 +3,33 @@ This page shows you how to add your insulin pump to Trio. To check whether yours
 
 ## Step 1: Add Pump
 
-Go to `Settings` > `Devices` > `Insulin Pump` and tap "Add Pump".
+<div class="filmstrip" markdown>
 
-![Pump Selection](img/Pump_selection.png)
-{align=center}
+<div markdown>
+![Settings screen](img/settings.png){ data-gallery="add-pump" }
+
+Open Trio's `Settings` tab (the gear), then tap "Devices".
+</div>
+
+<div markdown>
+![Devices settings](img/devices.png){ data-gallery="add-pump" }
+
+Tap "Insulin Pump".
+</div>
+
+<div markdown>
+![Insulin Pump settings](img/insulin_pump_settings.png){ data-gallery="add-pump" }
+
+Tap "Add Pump".
+</div>
+
+<div markdown>
+![Add Pump list](img/add_pump_list.png){ data-gallery="add-pump" }
+
+Trio shows the pumps it supports, grouped by manufacturer. Scroll down to see them all.
+</div>
+
+</div>
 
 ## Step 2: Select Your Pump
 Select your pump in Trio, then tap its name below for the remaining steps.
@@ -27,127 +50,242 @@ To switch to a different pump, first delete the current one from its settings sc
 ### Omnipod
 The first steps are the same for every Pod type.
 
-**Step 3**
-Begin the process of configuring your Pod by tapping the "Continue" button at the bottom of the "Pod Setup" screen.
+<div class="filmstrip" markdown>
 
-![Pod Setup Screen](img/1_eros_dash_pod_setup.png){ width="300px"  }
-{align=center}
+<div markdown>
+![Pod Setup Screen](img/1_eros_dash_pod_setup.png){ data-gallery="omnipod" }
+
+**Step 3**
+Tap "Continue" to begin setting up your Pod.
+</div>
+
+<div markdown>
+![Expiration Reminder Screen](img/2_eros_dash_pod_expiration.png){ data-gallery="omnipod" }
 
 **Step 4**
 Choose the expiration reminder that you prefer and tap "Next".
+</div>
 
-![Expiration Reminder Screen](img/2_eros_dash_pod_expiration.png){ width="300px"  }
-{align=center}
+<div markdown>
+![Low Reservoir Screen](img/3_eros_dash_pod_low_res.png){ data-gallery="omnipod" }
 
 **Step 5**
 Choose the low reservoir reminder that you prefer and tap "Next".
+</div>
 
-![Low Reservoir Screen](img/3_eros_dash_pod_low_res.png){ width="300px"  }
-{align=center}
+<div markdown>
+![Insulin Type Screen](img/4_eros_dash_pod_insulin_type.png){ data-gallery="omnipod" }
 
 **Step 6**
-Choose your insulin type and tap "Continue".
+Choose the insulin you use, then tap "Continue".
+</div>
 
-![Insulin Type Screen](img/4_eros_dash_pod_insulin_type.png){ width="300px"  }
-{align=center}
+<div markdown>
+![Pod Type Screen](img/select_omnipod_type.png){ data-gallery="omnipod" }
 
 **Step 7**
-Select your Pod type and tap "Confirm Pod Type". Be sure to select the correct type, or Trio will not be able to communicate with the Pod. Then continue with the steps for your Pod:
+Select your Pod type and tap "Confirm Pod Type".
+</div>
+
+</div>
+
+Be sure to select the correct Pod type in Step 7, or Trio will not be able to communicate with the Pod. Then continue with the steps for your Pod:
 
 - [Omnipod Classic (Eros)](#omnipod-classic-eros)
 - [Omnipod DASH](#omnipod-dash)
 - [Omnipod 5](#omnipod-5)
 
-![Pod Type Screen](img/select_omnipod_type.png){ width="300px"  }
-{align=center}
-
 #### Omnipod Classic (Eros)
 
-**Step 8**
-Connect your RileyLink, OrangeLink, or EmaLink and tap "Continue".
+<div class="filmstrip" markdown>
 
-![Eros Screen ](img/5_eros_pod_link_setup.png){ width="300px"  }
-{align=center}
+<div markdown>
+![RileyLink setup for Omnipod Classic](img/5_eros_pod_link_setup.png){ data-gallery="omnipod-classic" }
+
+**Step 8**
+Turn on the switch next to your RileyLink, OrangeLink, or EmaLink, then tap "Continue".
+</div>
+
+<div markdown>
+![Pair Omnipod Classic Pod](img/6_eros_pod_pair.png){ data-gallery="omnipod-classic" }
 
 **Step 9**
-Follow the on-screen instructions to fill and pair your Pod, attach it, and insert the cannula. Tap "Finish Setup" on the "Setup Complete" screen.
+Fill the Pod with insulin and leave the clear needle cap on. Keep your RileyLink, OrangeLink, or EmaLink about 6 inches (15 cm) from the Pod. After the Pod beeps twice, tap "Pair Pod". When Trio shows "Paired", tap "Continue".
+</div>
+
+<div markdown>
+![Attach Omnipod Classic Pod](img/7_eros_o5_pod_attach.png){ data-gallery="omnipod-classic" }
 
 **Step 10**
+Follow the on-screen instructions to attach the Pod, then tap "Continue" and "Confirm".
+</div>
+
+<div markdown>
+![Insert Cannula](img/8_pod_insert_cannula.png){ data-gallery="omnipod-classic" }
+
+**Step 11**
+Slide the switch to insert the cannula. When Trio shows "Inserted", tap "Continue".
+</div>
+
+<div markdown>
+![Check Cannula](img/9_pod_check_cannula.png){ data-gallery="omnipod-classic" }
+
+**Step 12**
+Check that the window on the top of the Pod is pink. If it is, tap "Yes". If the cannula is not inserted properly, tap "No" to deactivate the Pod.
+</div>
+
+<div markdown>
+![Omnipod Classic Setup Complete](img/10_pod_setup_complete.png){ data-gallery="omnipod-classic" }
+
+**Step 13**
+Setup complete! Tap "Finish Setup".
+</div>
+
+</div>
+
+**Step 14**
 Continue to [Connect CGM](cgm.md) _OR_ return to [New User Setup](../../new-user-setup.md)
 
 - - -
 
 #### Omnipod DASH
 
+<div class="filmstrip" markdown>
+
+<div markdown>
+![Pair Omnipod DASH Pod](img/6_dash_pod_pair.png){ data-gallery="omnipod-dash" }
+
 **Step 8**
-Follow the on-screen instructions to fill and pair your Pod, attach it, and insert the cannula. Tap "Finish Setup" on the "Setup Complete" screen.
+Fill the Pod with insulin and leave the blue needle cap on. After the Pod beeps twice, tap "Pair Pod". When Trio shows "Paired", tap "Continue".
+</div>
+
+<div markdown>
+![Attach Omnipod DASH Pod](img/7_dash_pod_attach.png){ data-gallery="omnipod-dash" }
 
 **Step 9**
+Follow the on-screen instructions to attach the Pod, then tap "Continue" and "Confirm".
+</div>
+
+<div markdown>
+![Insert Cannula](img/8_pod_insert_cannula.png){ data-gallery="omnipod-dash" }
+
+**Step 10**
+Slide the switch to insert the cannula. When Trio shows "Inserted", tap "Continue".
+</div>
+
+<div markdown>
+![Check Cannula](img/9_pod_check_cannula.png){ data-gallery="omnipod-dash" }
+
+**Step 11**
+Check that the window on the top of the Pod is pink. If it is, tap "Yes". If the cannula is not inserted properly, tap "No" to deactivate the Pod.
+</div>
+
+<div markdown>
+![Omnipod DASH Setup Complete](img/10_pod_setup_complete.png){ data-gallery="omnipod-dash" }
+
+**Step 12**
+Setup complete! Tap "Finish Setup".
+</div>
+
+</div>
+
+**Step 13**
 Continue to [Connect CGM](cgm.md) _OR_ return to [New User Setup](../../new-user-setup.md)
 
 - - -
 
 #### Omnipod 5
 
-**Step 8**
-Tap "Continue" to download the certificate that Omnipod 5 requires. This needs Internet access, but only for your first Omnipod 5 Pod on this phone.
+<div class="filmstrip" markdown>
 
-![O5 Screen 5](img/5_o5_get_cert.png){ width="600px"  }
-{align=center}
+<div markdown>
+![Omnipod 5 certificate](img/5_o5_certificate.png){ data-gallery="omnipod-5" }
+
+**Step 8**
+Tap "Continue" to download the certificate that Omnipod 5 requires. This needs internet access, but only for your first Omnipod 5 Pod on this phone.
+</div>
+
+<div markdown>
+![Pair Omnipod 5 Pod](img/6_o5_pod_pair.png){ data-gallery="omnipod-5" }
 
 **Step 9**
-Follow the on-screen instructions to pair your Omnipod 5 Pod.
+Fill the Pod with insulin and leave the clear needle cap on. After the Pod beeps twice, tap "Pair Pod". When Trio shows "Paired", tap "Continue".
+</div>
 
-![O5 Screen 6](img/6_pair_o5_pod.png){ width="450px"  }
-{align=center}
+<div markdown>
+![Attach Omnipod 5 Pod](img/7_eros_o5_pod_attach.png){ data-gallery="omnipod-5" }
 
 **Step 10**
-Proceed through the steps to insert the cannula.
+Follow the on-screen instructions to attach the Pod, then tap "Continue" and "Confirm".
+</div>
 
-![O5 Screen 7](img/7_o5_insert_cannula.png){ width="600px"  }
-{align=center}
+<div markdown>
+![Insert Cannula](img/8_pod_insert_cannula.png){ data-gallery="omnipod-5" }
 
 **Step 11**
-Setup complete! Tap "Finish Setup".
+Slide the switch to insert the cannula. When Trio shows "Inserted", tap "Continue".
+</div>
 
-![O5 Screen 8](img/o5_setup_complete.png){ width="300px"  }
-{align=center}
+<div markdown>
+![Check Cannula](img/9_pod_check_cannula.png){ data-gallery="omnipod-5" }
 
 **Step 12**
+Check that the window on the top of the Pod is pink. If it is, tap "Yes". If the cannula is not inserted properly, tap "No" to deactivate the Pod.
+</div>
+
+<div markdown>
+![Omnipod 5 Setup Complete](img/10_pod_setup_complete.png){ data-gallery="omnipod-5" }
+
+**Step 13**
+Setup complete! Tap "Finish Setup".
+</div>
+
+</div>
+
+**Step 14**
 Continue to [Connect CGM](cgm.md) _OR_ return to [New User Setup](../../new-user-setup.md)
 
 - - -
 
 ### Dana
-**Step 3**
-Select your Dana pump model from the list ("Dana-i/i2" or "DanaRS-v3") and tap "Continue".
+<div class="filmstrip" markdown>
 
-![Dana Screen 1](img/1_dana_pump_selection.png){ width="300px"  }
-{align=center}
+<div markdown>
+![Dana pump model](img/1_dana_pump_selection.png){ data-gallery="dana" }
+
+**Step 3**
+Select your Dana pump model and tap "Continue".
+</div>
+
+<div markdown>
+![Dana pairing information](img/2_dana_pump_setup.png){ data-gallery="dana" }
 
 **Step 4**
 Read the in-app information and tap "Continue" when ready to proceed.
+</div>
 
-![Dana Screen 2](img/2_dana_pump_setup.png){ width="300px"  }
-{align=center}
+<div markdown>
+![Dana insulin type](img/3_dana_insulin_type.png){ data-gallery="dana" }
 
 **Step 5**
-Choose your insulin type and tap "Continue".
+Choose the insulin you use, then tap "Continue".
+</div>
 
-![Dana Screen 3](img/3_dana_insulin_type.png){ width="300px"  }
-{align=center}
+<div markdown>
+![Dana delivery speed](img/4_dana_delivery_speed.png){ data-gallery="dana" }
 
 **Step 6**
 Choose your insulin delivery speed and tap "Continue".
+</div>
 
-![Dana Screen 4](img/4_dana_delivery_speed.png){ width="300px"  }
-{align=center}
+<div markdown>
+![Dana found pumps](img/5_dana_pairing.png){ data-gallery="dana" }
 
 **Step 7**
 Select your pump from the list of found pumps.
+</div>
 
-![Dana Screen 5](img/5_dana_scan_connect.png){ width="300px"  }
-{align=center}
+</div>
 
 **Step 8**
 Continue to [Connect CGM](cgm.md) _OR_ return to [New User Setup](../../new-user-setup.md)
@@ -158,23 +296,48 @@ Continue to [Connect CGM](cgm.md) _OR_ return to [New User Setup](../../new-user
 
 You need the pump base (the reusable part) and a new reservoir patch.
 
+!!! info "Before you choose the Patch Settings"
+    - "Max hourly insulin" and "Max daily insulin" are limits that are saved to the pump. The numbers you see at first are the app's defaults, not recommendations. Discuss suitable values with your care team.
+    - An extended "Patch Lifetime" is not recommended. The patch is intended to be used for only 3 days and 8 hours, and it may become unreliable after that.
+
+<div class="filmstrip" markdown>
+
+<div markdown>
+![Medtrum insulin type](img/1_medtrum_insulin_type.png){ data-gallery="medtrum" }
+
 **Step 3**
-Choose your insulin type and tap "Continue".
+Choose the insulin you use, then tap "Continue".
+</div>
+
+<div markdown>
+![Medtrum Patch Settings](img/2_medtrum_patch_settings.png){ data-gallery="medtrum" }
 
 **Step 4**
 Review the "Patch Settings" and tap "Continue".
+</div>
 
-- "Max hourly insulin" and "Max daily insulin" are limits that are saved to the pump. Discuss suitable values with your care team.
-- An extended "Patch Lifetime" is not recommended. The patch is intended to be used for only 3 days and 8 hours, and it may become unreliable after that.
+<div markdown>
+![Medtrum pump base serial number](img/3_medtrum_pump_base.png){ data-gallery="medtrum" }
 
 **Step 5**
 Enter or scan the serial number of your pump base, then tap "Save and continue". You can find it on the back of the pump base or on the product box.
+</div>
+
+<div markdown>
+![Medtrum Fill and Prime the Patch](img/4_medtrum_priming.png){ data-gallery="medtrum" }
 
 **Step 6**
-Follow the on-screen instructions to connect the pump base to a new patch and fill the patch with insulin, then tap "Start priming". Do not attach the patch to your body yet.
+Connect the pump base to a new patch and fill the patch with at least 70 units of insulin. Press the needle button, then tap "Start priming". Do not attach the patch to your body yet.
+</div>
+
+<div markdown>
+![Medtrum Attach and Activate the Patch](img/5_medtrum_activation.png){ data-gallery="medtrum" }
 
 **Step 7**
-Follow the on-screen instructions to attach the patch to your body, then tap "Activate Patch".
+Remove the safety lock, attach the patch to your body, and press the needle button to insert the needle. Then tap "Activate Patch".
+</div>
+
+</div>
 
 **Step 8**
 Continue to [Connect CGM](cgm.md) _OR_ return to [New User Setup](../../new-user-setup.md)
@@ -183,23 +346,30 @@ Continue to [Connect CGM](cgm.md) _OR_ return to [New User Setup](../../new-user
 
 ### Medtronic
 
-**Step 3**
-Choose your insulin type and tap "Continue".
+<div class="filmstrip" markdown>
 
-![Medtronic Screen 1](img/1_medtronic_insulin_type.png){ width="300px"  }
-{align=center}
+<div markdown>
+![Medtronic insulin type](img/1_medtronic_insulin_type.png){ data-gallery="medtronic" }
+
+**Step 3**
+Choose the insulin you use, then tap "Continue".
+</div>
+
+<div markdown>
+![Medtronic RileyLink setup](img/2_medtronic_link_setup.png){ data-gallery="medtronic" }
 
 **Step 4**
-Connect your RileyLink, OrangeLink, or EmaLink and tap "Continue".
+Turn on the switch next to your RileyLink, OrangeLink, or EmaLink, then tap "Continue".
+</div>
 
-![Medtronic Screen 2](img/2_medtronic_link_setup.png){ width="300px"  }
-{align=center}
+<div markdown>
+![Medtronic pump setup](img/3_medtronic_pump_setup.png){ data-gallery="medtronic" }
 
 **Step 5**
-Enter your pump region, pump color, and 6-digit pump ID. Then tap "Connect" when the button turns blue.
+Enter your pump region, pump color, and 6-digit pump ID. Then tap "Connect", which is gray until everything is filled in.
+</div>
 
-![Medtronic Screen 3](img/3_medtronic_pump_setup.png){ width="300px"  }
-{align=center}
+</div>
 
 **Step 6**
 Continue to [Connect CGM](cgm.md) _OR_ return to [New User Setup](../../new-user-setup.md)
@@ -216,14 +386,30 @@ Read the [Tandem Mobi requirements and known limitations](../../../install/build
     - Unpair the pump from any other app and remove it from your iPhone's saved Bluetooth devices (iOS Settings, Bluetooth, tap the pump, choose "Forget").
     - Check that the basal rates and the maximum basal and bolus limits in Trio are the ones you want to use. Trio saves them to the pump at the end of setup.
 
+<div class="filmstrip" markdown>
+
+<div markdown>
+![Tandem Mobi insulin type](img/1_tandem_insulin_type.png){ data-gallery="tandem" }
+
 **Step 3**
-Choose your insulin type and tap "Continue".
+Choose the insulin you use, then tap "Continue".
+</div>
+
+<div markdown>
+![Tandem Mobi Sound Settings](img/2_tandem_sound_settings.png){ data-gallery="tandem" }
 
 **Step 4**
 Choose "Beep" or "Vibrate" for each kind of pump event, then tap "Continue". There is no silent option.
+</div>
+
+<div markdown>
+![Tandem Mobi on the charging pad](img/3_tandem_charging_pad.png){ data-gallery="tandem" }
 
 **Step 5**
 Place your Mobi on the center of the charging pad and wait for Trio to find it. If it is not found, tap "Pump not detected?" for tips.
+</div>
+
+</div>
 
 **Step 6**
 When Trio asks you to, pick up your pump, wait a second, then double-press the button on the pump. You should hear two beeps.
