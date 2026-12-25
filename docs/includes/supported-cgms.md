@@ -3,7 +3,7 @@
 <!--include-markdown-supported-cgms-start-->
 ✅ The following CGMs can be used with Trio:
 
-- **Abbott:** [FreeStyle Libre 1 / 2 / 2 Plus](../install/build/requirements/devices/cgm.md#freestyle-libre-1-2-2-plus)  (limited models) , [3 / 3 Plus](../install/build/requirements/devices/cgm.md#freestyle-libre-3-3-plus)
+- **Abbott:** [FreeStyle Libre 1 / 2 / 2 Plus](../install/build/requirements/devices/cgm.md#freestyle-libre-1-2-2-plus) , [3 / 3 Plus](../install/build/requirements/devices/cgm.md#freestyle-libre-3-3-plus)
 - **Dexcom:** [G6 / ONE](../install/build/requirements/devices/cgm.md#dexcom-g6-one) , [G7 / ONE+](../install/build/requirements/devices/cgm.md#dexcom-g7-one) , [Stelo](../install/build/requirements/devices/cgm.md#dexcom-stelo)
 - **Roche:** [Accu-Chek SmartGuide](../install/build/requirements/devices/cgm.md#accu-chek-smartguide)
 - **Senseonics:** [Eversense E3 / 365](../install/build/requirements/devices/cgm.md#eversense-e3-365)
@@ -17,14 +17,13 @@
 - US Libre 1 14-day sensors (via transmitters)
 - International Libre 1 sensors (via transmitters)
 - European Libre 2 / 2 Plus sensors (via transmitters)
-- European Libre 2 / 2 Plus sensors (direct via Bluetooth)
+- Libre 2 / 2 Plus sensors from all regions (direct via Bluetooth)
 <!--include-markdown-supported-freestyle-sensors-end-->
 
 <!--include-markdown-unsupported-freestyle-sensors-start-->
 
 !!! info "❌ Unsupported FreeStyle Libre sensors"
      
-    - Non-European FreeStyle Libre 2 (US models not supported)
     - FreeStyle Libre Pro
     - FreeStyle Libre H
 <!--include-markdown-unsupported-freestyle-sensors-end-->
@@ -37,8 +36,8 @@
 |Libre 1|US|14 days|✅ Yes|Transmitter|
 |Libre 1|International (non US, non EU)|14 days|✅ Yes|Transmitter|
 |Libre 1|Europe|14 days|✅ Yes|Transmitter|
-|Libre 2 / 2 Plus|Europe|14 days|✅ Yes|Bluetooth|
-|Libre 2 (non-European)|US|14 days|❌ **No**|N/A|
+|Libre 2|All regions|14 days|✅ Yes|Bluetooth|
+|Libre 2 Plus|All regions|15 days|✅ Yes|Bluetooth|
 |Libre 3|All regions|14 days|✅ Yes|Bluetooth|
 |Libre 3 Plus|All regions|15 days|✅ Yes|Bluetooth|
 |FreeStyle Libre Pro|All regions|14 days|❌ **No**|N/A|

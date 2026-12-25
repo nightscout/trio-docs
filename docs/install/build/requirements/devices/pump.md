@@ -28,18 +28,23 @@ No other pumps work with Trio at this time, but other open-source closed-loop op
 
 The Omnipod 5 pods were launched in 2022 and use Bluetooth, so they connect directly to the phone and don't require a RileyLink or similar device. The Omnipod 5 pods are designed to be used with SmartAdjust, an automated looping algorithm that runs on the pod and connects directly to a CGM. This algorithm is only available when used with the official Omnipod 5 app or Controller. When paired with Trio, the Omnipod 5 pod will not connect to a CGM and only receive commands (automated and manual) from the Trio app running on an iPhone. If you want to use the SmartAdjust algorithm on the pod, you have to pair a brand new pod with the Omnipod 5 app or Controller. To reiterate: your Omnipod 5 pod and CGM must both be in-range of and connected to your iPhone running Trio in order for automated looping to occur.
 
+![Omnipod 5 pod from above, and its underside with the clear tab](img/pod-clear-tab.png){width="450"}
+{align=center}
+
 #### Omnipod DASH
 
 The DASH Pods were launched in 2019 and use Bluetooth, so they don't require a RileyLink or similar device as they connect directly to the phone. DASH Pods are easy to identify with their blue tab instead of the clear tab used on Eros and Omnipod 5.
 
-![dash](img/dash.png)
+![DASH pod from above, and its underside with the blue tab](img/pod-blue-tab.png){width="450"}
 {align=center}
 
 #### Omnipod Eros
 
-Eros pods were launched in 2013 and continue to be sold by Insulet. As of December 2023, they are no longer available in the US but are obtainable in other countries for now. Eros pods are also referred to as "Omnipod System", "Omnipod Classic", or "Gen3". The Eros uses radio waves for communication between the Pod and the PDM. The iPhone does not support these radio waves, so in order to use Eros with Trio, you need to get a separate device that can translate radio waves to Bluetooth. These devices are called RileyLink, EmaLink, etc.
+Eros is the original Omnipod, also called "Omnipod Classic", "Omnipod System", or "Gen3". Many countries have stopped selling it, but some still might.
 
-![eros](img/eros.png){width="250"}
+Eros pods communicate by radio signals that an iPhone cannot use. You also need a RileyLink, OrangeLink, or EmaLink, a small device that you keep near you so your iPhone can talk to the pod.
+
+![Eros pod from above, and its underside with the clear tab](img/pod-clear-tab.png){width="450"}
 {align=center}
 
 ### Sooil Dana pumps

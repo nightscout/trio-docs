@@ -1,28 +1,28 @@
 # CGM
-This section allows you to choose your glucose data source. Most options are self-explanatory.  For more information on compatible CGMs, please see the following [link](../../../install/build/requirements/devices/cgm.md#compatible-cgm).
+This page shows you how to add your continuous glucose monitor (CGM) to Trio. To check whether yours is supported, see [Compatible CGMs](../../../install/build/requirements/devices/cgm.md#compatible-cgm).
 
 ## Step 1: Add CGM
 
-The first step in setting up your continuous glucose monitor (CGM) on Trio is to go to **Settings > Devices > Continuous Glucose Monitor** and tap **Add CGM**. Trio shows the CGMs it supports, grouped by manufacturer.
+Go to `Settings` > `Devices` > `Continuous Glucose Monitor` and tap "Add CGM". Trio shows the CGMs it supports, grouped by manufacturer.
 
 ![CGM Setup](img/cgm_setup.png)
 {align=center}
 
 ## Step 2: Select Your CGM
-Select your CGM from the in-app menu and from the options below for step by step instructions. The links below will guide you through the connection instructions for your specific CGM:  
+Select your CGM in Trio, then tap its name below for the remaining steps.
 
-| Section in the menu | Name in the menu | Instructions |
-|---|---|---|
-| Abbott | FreeStyle Libre 1 / 2 / 2+ | [FreeStyle Libre 1 / 2 / 2 Plus](#freestyle-libre-1-2-2-plus) |
-| Abbott | FreeStyle Libre 3 / 3+ | [FreeStyle Libre 3 / 3 Plus](#freestyle-libre-3-3-plus) |
-| Dexcom | Dexcom G6 / ONE | [Dexcom G6 / ONE](#dexcom-g6-one) |
-| Dexcom | Dexcom G7 / ONE+ / Stelo | [Dexcom G7 / ONE+ / Stelo](#dexcom-g7-one-stelo) |
-| Roche | Accu-Chek SmartGuide | [Accu-Chek SmartGuide](#accu-chek-smartguide) |
-| Senseonics | Eversense (E3, E365) | [Eversense E3 / 365](#eversense-e3-365) |
-| Syai | Syai Ultra | [Syai Ultra](#syai-ultra) |
-| Other Sources | Nightscout as CGM | [Nightscout as CGM](#nightscout-as-cgm) |
-| Other Sources | xDrip4iOS | [xDrip4iOS](#xdrip4ios) |
-| Simulator | Glucose Simulator | [Glucose Simulator](#glucose-simulator) |
+| Section in the menu | Name in the menu |
+|---|---|
+| Abbott | [FreeStyle Libre 1 / 2 / 2+](#freestyle-libre-1-2-2-plus) |
+| Abbott | [FreeStyle Libre 3 / 3+](#freestyle-libre-3-3-plus) |
+| Dexcom | [Dexcom G6 / ONE](#dexcom-g6-one) |
+| Dexcom | [Dexcom G7 / ONE+ / Stelo](#dexcom-g7-one-stelo) |
+| Roche | [Accu-Chek SmartGuide](#accu-chek-smartguide) |
+| Senseonics | [Eversense (E3, E365)](#eversense-e3-365) |
+| Syai | [Syai Ultra](#syai-ultra) |
+| Other Sources | [Nightscout as CGM](#nightscout-as-cgm) |
+| Other Sources | [xDrip4iOS](#xdrip4ios) |
+| Simulator | [Glucose Simulator](#glucose-simulator) |
 
 !!! warning "Dexcom G5 is no longer supported"
     Support for Dexcom G5 was dropped in Trio v1.1.0. Dexcom G5 transmitters (their IDs start with 4) cannot be added. If you used a G5 in an earlier version of Trio, no CGM is selected after you update, and Trio receives no glucose readings until you add a supported CGM.
@@ -66,9 +66,6 @@ If your sensor has no code, tap "Start Without a Code". The transmitter then ask
 
 **Step 6**
 Keep your phone near the transmitter while Trio connects. This can take a few minutes. In Direct mode, iOS shows a Bluetooth pairing request the first time. Tap "Pair" within about a minute.
-
-![Dexcom G6 Pairing](img/4_dexcom_g6_pairing.png){ width="300px" }
-{align=center}
 
 **Step 7**
 If the sensor is new, wait for warmup to end. Warmup takes 2 hours for Dexcom G6 and Dexcom ONE, and 50 minutes for an [Anubis](#anubis-transmitters) transmitter. You get no glucose readings, alerts, or alarms until then.
@@ -195,16 +192,30 @@ G7, ONE+, and Stelo sensors are factory calibrated and do not need calibrating. 
 - - -
 
 ### FreeStyle Libre 1 / 2 / 2 Plus
-This option can be used to pair a compatible Libre 1, Libre 2, or Libre 2 Plus sensor directly to Trio without going through a separate app like xDrip4iOS. For Libre 3 and Libre 3 Plus sensors, see [FreeStyle Libre 3 / 3 Plus](#freestyle-libre-3-3-plus) instead.
+Use this option to connect a Libre 2 or Libre 2 Plus sensor directly to Trio, or a Libre 1 sensor through a third-party transmitter. For Libre 3 and Libre 3 Plus sensors, see [FreeStyle Libre 3 / 3 Plus](#freestyle-libre-3-3-plus) instead.
+
+Trio cannot start these sensors. Start a Libre 1 sensor with the Libre app or reader, and wait for its warmup to end before you continue.
+
+For every new Libre 2 or Libre 2 Plus sensor:
+
+1. Start the sensor with the Libre app.
+1. Before the warmup ends, find the Libre app in the iPhone's `Settings` and turn off its Bluetooth access.
+1. Wait for the warmup to end. It takes about 60 minutes.
+1. Continue with the steps below.
+
+!!! warning "The Libre app's alarms will not reach you"
+    Keep Bluetooth off for the Libre app for as long as Trio reads the sensor directly. The sensor connects to only one app at a time, so Trio can lose its readings if the Libre app connects. Set up Trio's own [Glucose Alarm Limits](../notifications/trio-notifications.md#glucose-alarm-limits) before you rely on this CGM.
 
 **Step 3**
-Tap "Libre 2 Direct" to use Libre 2 sensors or "Bluetooth Transmitters" to use Libre 1 sensors with a Miao Miao or other 3rd party transmitter.
+Tap "Libre 2 Direct" to use Libre 2 or Libre 2 Plus sensors or "Bluetooth Transmitters" to use Libre 1 sensors with a Miao Miao or other 3rd party transmitter.
 
 ![Libre Setup](img/1_libre_setup.png){ width="300px"  }
 {align=center}
 
 **Step 4 (Libre 2 Direct)**
-Tap "Pair Sensor" to connect your Libre 2/2+ sensor to Trio.
+Tap "Pair Sensor", then hold the top of your phone against the sensor until a check mark appears. Keep the phone unlocked and Trio open. It can take up to four minutes for the connection to start working.
+
+The first time you pair a sensor from outside Europe, your phone needs an internet connection. If Trio says the keys for the sensor are not available, connect to the internet and scan again.
 
 ![Libre 2 Setup](img/2_libre2_pairing.png){ width="300px"  }
 {align=center}
@@ -271,15 +282,11 @@ Continue to [Connect Watch](smart-watch.md) _OR_ return to [New User Setup](../.
     The 365 transmitter is not able to connect to multiple apps or devices at the same time, due to the security protocol.
     Make sure you either use the Eversense app or Trio, but not both at the same time.
 
-**Step 1**
-Disconnect from the Eversense app.
+Before you add the CGM to Trio, disconnect the transmitter from the Eversense app:
 
-    Go to Connect from the main menu and click on the connected sensor.
-    
-    Press OK to disconnect the transmitter.
-
-**Step 2**
-Forget the transmitter from Bluetooth on your phone.
+1. In the Eversense app, open "Connect" from the main menu and tap the connected sensor.
+1. Tap "OK" to disconnect the transmitter.
+1. In the iPhone's Bluetooth settings, forget the transmitter.
 
 **Step 3**
 Select whether you want to pair the Eversense E3 or the Eversense 365.
@@ -294,8 +301,8 @@ Log in using your Eversense account. If you do not have an account or you forgot
 {align=center}
 
 **Step 5**
-Now put your Eversense transmitter in pairing mode (done by tapping the button 3 times), and wait till your Serial Number shows up on screen.
-Click on the found transmitter, accept the pairing prompt (if shown), and wait until the pairing process is completed!
+Put your Eversense transmitter in pairing mode by pressing its button 3 times, and wait until your serial number shows up on screen.
+Tap the transmitter, accept the pairing prompt if iOS shows one, and wait until pairing is complete.
 
 ![Eversense Transmitter scanning](img/3_eversense_transmitter_scanning.PNG){ width="300px" }
 {align=center}
@@ -314,20 +321,17 @@ Wait a minute while Trio is scanning for your Accu-Chek SmartGuide.
 {align=center}
 
 **Step 4**
-Once Trio has found your Accu-Chek SmartGuide, it prompts you to confirm the Serial Number.
-This Serial Number can be found on the twist cap of your applicator.
+Once Trio has found your Accu-Chek SmartGuide, confirm the serial number. It is on the twist cap of your applicator.
 
-![Accu-Chek Scanning](img/2_accu-chek_device_found.png){ width="300px" }
+![Accu-Chek Device Found](img/2_accu-chek_device_found.png){ width="300px" }
 {align=center}
 
 **Step 5**
-After you've confirmed the Serial Number, Trio will pair and configure your CGM.
-It might be the case that iOS asks for a Bluetooth pairing code, this code can be found at the top of the twist cap.
-After pairing, be sure to either never remove your CGM from the Bluetooth list or keep the twist cap/pincode somewhere safe.
+Trio then pairs with your CGM and sets it up. If iOS asks for a Bluetooth pairing code, use the code at the top of the twist cap.
 
-**Note** you will need this pincode if you want to migrate to a new phone
+Keep the twist cap or write the code down. You need it to pair the sensor again if you remove it from the iPhone's Bluetooth list or move to a new phone.
 
-![Accu-Chek Scanning](img/3_accu-chek_pairing.png){ width="300px" }
+![Accu-Chek Pairing](img/3_accu-chek_pairing.png){ width="300px" }
 {align=center}
 
 **Step 6**
@@ -338,15 +342,17 @@ Continue to [Connect Watch](smart-watch.md) _OR_ return to [New User Setup](../.
 ### Syai Ultra
 
 !!! warning "Do not use the Syai app and Trio at the same time"
-    The sensor talks to only one device at a time. Stay signed out of the official Syai app while Trio is using the sensor.
+    The sensor talks to only one app at a time. Force-quit the official Syai app before you pair, and stay signed out of it while Trio is using the sensor.
 
-You need a Syai account, internet access, and a new sensor. A sensor that was already activated in the Syai app cannot be paired to Trio.
+You need a Syai account and internet access.
 
 **Step 3**
-Apply the sensor and sign in to your Syai account.
+If you are starting a new sensor, apply it. Then sign in to your Syai account.
 
 **Step 4**
-Scan the QR code on the sensor applicator, or search for sensors nearby, and follow the prompts to activate the sensor.
+If a sensor is already running on your Syai account, Trio shows it. Tap "Use This Sensor" to keep using it in Trio.
+
+For a new sensor, tap "Scan Applicator" to scan the QR code on the sensor applicator, or "Search Nearby", and follow the prompts to pair it.
 
 **Step 5**
 Continue to [Connect Watch](smart-watch.md) _OR_ return to [New User Setup](../../new-user-setup.md)
