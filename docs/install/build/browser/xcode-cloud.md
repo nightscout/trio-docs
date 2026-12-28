@@ -17,7 +17,7 @@ This is for you if you already build *Trio* with a browser, so that *Trio* is in
 
 You need:
 
-* your *GitHub* username and your <code>Trio</code> `fork`
+* your <code>Trio</code> `fork`, and the name in its web address: the part between `github.com/` and `/Trio`
 * the *Apple* Account you use to build *Trio*
 * an iPhone with the *Safari* and *Shortcuts* apps. On a computer, you can use a bookmark instead: see [No iPhone at hand](#no-iphone-at-hand)
 
@@ -53,7 +53,8 @@ The guide has the buttons you need. These are its steps:
 1. **Sign in to *App Store Connect*.** Tap `Open App Store Connect` in the guide and sign in with the *Apple* Account you use to build *Trio*. Stay on that page
 1. **Run the shortcut on that page.**
     * Tap the menu button beside the address, then `Share`, and choose **Set Up Trio Builds**. If it is not in the list, the shortcut has not been added yet
-    * Enter your *GitHub* username, then choose `main` (the released version) or `dev` (the development version)
+    * When it asks for your *GitHub* username, enter the name from your `fork`'s web address. For `https://github.com/my-name/Trio`, that is `my-name`.
+    * Choose `main` (the released version) or `dev` (the development version)
     * Your iPhone asks whether the shortcut may connect to `api.github.com` and to `apple.com`. Tap `Allow` each time. It uses *GitHub* to look for the `ci_scripts` folder in your `fork`, and *Apple's* site to show the form
 1. **Check.** In the form, tap `Check`. This looks everything up and changes nothing
     * If it says your `fork` has no build script, sync your `fork` as in step 1 and run the shortcut again
