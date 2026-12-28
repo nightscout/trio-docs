@@ -78,6 +78,7 @@ When you are ready to proceed, take your time, read carefully, and complete the 
         * [Successful Monthly Action](https://loopkit.github.io/loopdocs/browser/automatic/#successful-monthly-action)
         * [Automatic Certificate Renewal - annual event](https://loopkit.github.io/loopdocs/browser/automatic/#automatic-certificate-renewal)
         * [Open-Source App Schedule for rebuilding](https://loopkit.github.io/loopdocs/browser/automatic/#open-source-app-schedule)
+    - **What if *GitHub* cannot build for me?** *GitHub* often has no Mac computer free for free accounts. Once *Trio* is in your *TestFlight*, you can also [Build with *Xcode Cloud*](xcode-cloud.md){: target="_blank" }, *Apple's* own build service.
     - **Can I use this for my child?** You, as the adult, can install using *TestFlight* on your child's phone. The explicit steps are provided at [Install on Phone: *TestFlight* for a Child](install-from-testflight.md#testflight-for-a-child){: target="_blank" }.
     - **Can I still use my customizations?** Yes. [Customize using Browser](browser-customizations.md){: target="_blank" }
     - **Is there a build video?** Yes. [How to Build the *Loop* App With a Web Browser](https://www.youtube.com/watch?v=kiu5ho0MTW8)
