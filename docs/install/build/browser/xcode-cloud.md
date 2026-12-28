@@ -85,11 +85,15 @@ To watch the build, open [*App Store Connect*](https://appstoreconnect.apple.com
 
 After a few minutes, the build is in the *TestFlight* app for everyone in the group.
 
-### Using GitHub and Xcode Cloud side by side
+### Turn off your GitHub build
 
-You can keep your *GitHub* build. The two do not get in each other's way, with two things to watch:
+Once a build from *Xcode Cloud* is on your phone, turn off the *GitHub* build. If you use both, two builds could get the same build number, and *TestFlight* refuses the second one.
 
-* Do not run a *GitHub* build and an *Xcode Cloud* build at the same time. Both could pick the same build number, and *TestFlight* refuses the second upload
+In your `fork` on *GitHub*, open `Actions`, choose `4. Build Trio`, tap the `...` menu, then `Disable workflow`. To build with *GitHub* again later, choose `Enable workflow` in the same place.
+
+If you do switch between the two:
+
+* Do not run a *GitHub* build and an *Xcode Cloud* build at the same time
 * *Xcode Cloud* counts its own build numbers and does not see your *GitHub* builds. After a *GitHub* build, set the next number before you build with *Xcode Cloud* again: in *App Store Connect*, choose your *Trio* app, then `Xcode Cloud`, `Settings`, `Build Number`, and set `Next Build Number` above the highest build number you see in *TestFlight*. Otherwise *Xcode Cloud* builds the app and *TestFlight* then refuses the upload
 
 Going the other way needs nothing: a *GitHub* build continues after the highest build number, including those from *Xcode Cloud*.
@@ -111,4 +115,4 @@ On a computer, the guide offers a bookmark in place of the shortcut. Open its se
 * **The form stops with an error:** nothing was broken. Tap `Check` again. If the *Xcode Cloud* setup was already created, the form continues from there
 * **The build fails in *Xcode Cloud*:** open the build in *App Store Connect* and look at the step that failed. Ask for help with that message: see [Where to Get Help with Browser Build](browser-build-errors.md#where-to-get-help-with-browser-build){: target="_blank" }
 * **The build finished but is not in the *TestFlight* app on your phone:** [add it to your *TestFlight* group](#add-the-build-to-your-testflight-group)
-* **You would rather go back:** keep using `4. Build Trio` on *GitHub*. Setting up *Xcode Cloud* does not change your *GitHub* build
+* **You would rather go back:** use `4. Build Trio` on *GitHub* again. If you turned it off, [enable it first](#turn-off-your-github-build)
