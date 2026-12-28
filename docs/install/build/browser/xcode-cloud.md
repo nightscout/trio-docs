@@ -19,6 +19,7 @@ You need:
 
 * your <code>Trio</code> `fork`, and the name in its web address: the part between `github.com/` and `/Trio`
 * the *Apple* Account you use to build *Trio*
+* no agreements waiting for you at *Apple*. In [*App Store Connect*](https://appstoreconnect.apple.com){: target="_blank" }, open `Business` and accept any that are waiting. Otherwise you may be stopped later
 * an iPhone with the *Safari* and *Shortcuts* apps. On a computer, you can use a bookmark instead: see [No iPhone at hand](#no-iphone-at-hand)
 
 Your `fork` must contain the folder `ci_scripts`. *Xcode Cloud* cannot build *Trio* without it. The form checks this for you and stops if the folder is missing.
@@ -46,19 +47,20 @@ The guide has the buttons you need. These are its steps:
 
 1. **Update your `fork`.** On *GitHub*, open your <code>Trio</code> `fork`, tap `Sync fork`, then `Update branch`
 1. **Add the shortcut.**
-    * Tap `Download the shortcut` in the guide, then `Download`
-    * Open the downloaded file **Set Up Trio Builds** from *Safari's* downloads or from the *Files* app
-    * The *Shortcuts* app opens. Tap `Add Shortcut`
+    * Tap `Download the shortcut` in the guide, then `Download`. It can look as if nothing happened, but you do not need to tap it again
+    * Open the *Files* app, then `Downloads`, and tap **Set Up Trio Builds**
+    * The *Shortcuts* app opens. Tap `Add Shortcut`. If you then see a list of actions, tap `Done` and do not change anything
     * Open the *Settings* app and go to `Apps`, `Shortcuts`, `Advanced`. Turn on `Allow Running Scripts`. You can turn it off again when you finish
 1. **Sign in to *App Store Connect*.** Tap `Open App Store Connect` in the guide and sign in with the *Apple* Account you use to build *Trio*. Stay on that page
 1. **Run the shortcut on that page.**
-    * Tap the menu button beside the address, then `Share`, and choose **Set Up Trio Builds**. If it is not in the list, the shortcut has not been added yet
+    * Tap the menu button beside the address, then `Share`. On older iPhone software, `Share` is at the bottom of the screen. Tap `View More` if you see it, then choose **Set Up Trio Builds**. If it is not in the list, the shortcut has not been added yet
     * When it asks for your *GitHub* username, enter the name from your `fork`'s web address. For `https://github.com/my-name/Trio`, that is `my-name`.
     * Choose `main` (the released version) or `dev` (the development version)
     * Your iPhone asks whether the shortcut may connect to `api.github.com` and to `apple.com`. Tap `Allow` each time. It uses *GitHub* to look for the `ci_scripts` folder in your `fork`, and *Apple's* site to show the form
 1. **Check.** In the form, tap `Check`. This looks everything up and changes nothing
     * If it says your `fork` has no build script, sync your `fork` as in step 1 and run the shortcut again
-    * If it shows `Connect GitHub`, tap that and allow your <code>Trio</code> `fork` only. When *Apple* says it is connected, go back to the form with *Safari's* tabs button and tap `Check` again
+    * If it shows `Connect GitHub`, tap that. *GitHub* opens. If it shows a list of accounts, choose the one that has your <code>Trio</code> `fork`. Then choose `Only select repositories`, select `Trio`, and tap `Install`
+    * When it says *Xcode Cloud* is connected, go back to the form with *Safari's* tabs button, not the back button, and tap `Check` again. If the form is gone, run the shortcut again
 1. **Set up.** Tap `Set up Xcode Cloud` and wait for `Done`
 
 ### Build
