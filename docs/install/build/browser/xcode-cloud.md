@@ -64,14 +64,26 @@ The guide has the buttons you need. These are its steps:
 ### Build
 
 1. In the same form, tap `Start a build`
-1. When the build finishes, *Trio* appears in *TestFlight*. Install it from there when you are ready: see [Install Trio from TestFlight](install-from-testflight.md){: target="_blank" }
+1. When the build finishes, [add it to your *TestFlight* group](#add-the-build-to-your-testflight-group). Until you do, it does not show up on your phone
+1. Install it from *TestFlight* when you are ready: see [Install Trio from TestFlight](install-from-testflight.md){: target="_blank" }
 
 To watch the build, open [*App Store Connect*](https://appstoreconnect.apple.com/apps){: target="_blank" }, choose your *Trio* app, then `Xcode Cloud`.
 
 !!! important "Builds do not start by themselves"
     *Xcode Cloud* only builds when you start a build. A *TestFlight* build expires after 90 days, so build again before then.
 
-    To build again later: sync your `fork`, run the shortcut the same way, tap `Check`, then `Start a build`.
+    To build again later: sync your `fork`, run the shortcut the same way, tap `Check`, then `Start a build`. When it finishes, add the new build to your *TestFlight* group.
+
+### Add the build to your TestFlight group
+
+*TestFlight* only offers a build to the people in a group that has that build. You must add every *Xcode Cloud* build to your group yourself. This is *Apple's* rule, even if your group has `Enable automatic distribution` checked: that setting does not include *Xcode Cloud* builds.
+
+1. Open [*App Store Connect*](https://appstoreconnect.apple.com/apps){: target="_blank" } and choose your *Trio* app
+1. Open the `TestFlight` tab and wait until the new build is in the list
+1. Under `Internal Testing`, choose your group. This is the group you made when you first set up *Trio*: see [Configure *TestFlight* Group for the App](actions/prepare-testflight.md#configure-testflight-group-for-the-app){: target="_blank" }
+1. Tap the plus button next to `Builds` and add the new build
+
+After a few minutes, the build is in the *TestFlight* app for everyone in the group.
 
 ### Using GitHub and Xcode Cloud side by side
 
@@ -98,4 +110,5 @@ On a computer, the guide offers a bookmark in place of the shortcut. Open its se
 * **The form says your `fork` has no build script:** your `fork` is not up to date, or its version of *Trio* does not support *Xcode Cloud* yet. Sync your `fork` and try again
 * **The form stops with an error:** nothing was broken. Tap `Check` again. If the *Xcode Cloud* setup was already created, the form continues from there
 * **The build fails in *Xcode Cloud*:** open the build in *App Store Connect* and look at the step that failed. Ask for help with that message: see [Where to Get Help with Browser Build](browser-build-errors.md#where-to-get-help-with-browser-build){: target="_blank" }
+* **The build finished but is not in the *TestFlight* app on your phone:** [add it to your *TestFlight* group](#add-the-build-to-your-testflight-group)
 * **You would rather go back:** keep using `4. Build Trio` on *GitHub*. Setting up *Xcode Cloud* does not change your *GitHub* build
