@@ -72,7 +72,7 @@ The guide has the buttons you need. These are its steps:
 To watch the build, open [*App Store Connect*](https://appstoreconnect.apple.com/apps){: target="_blank" }, choose your *Trio* app, then `Xcode Cloud`.
 
 !!! important "Builds do not start by themselves"
-    *Xcode Cloud* only builds when you start a build. A *TestFlight* build expires after 90 days, so build again before then.
+    *Xcode Cloud* only builds when you start a build. A *TestFlight* build expires after 90 days, so build again before then. Put a reminder in your calendar to build every month.
 
     To build again later: sync your `fork`, run the shortcut the same way, tap `Check`, then `Start a build`. When it finishes, add the new build to your *TestFlight* group.
 
