@@ -9,7 +9,7 @@ The following pumps are compatible with Trio:
 * [DanaRS-v3](#danars)
 * [Medtrum Nano](#medtrum-nano) (200U and 300U)
 * [Older MiniMed pumps](#medtronic-pumps)
-* [Tandem Mobi (Beta)](#tandem-mobi)
+* [Tandem Mobi](#tandem-mobi)
 
 See [Add your insulin pump](../../../../configuration/settings/devices/pump.md) for how each pump is listed in the app and how to pair it.
 
@@ -22,29 +22,38 @@ No other pumps work with Trio at this time, but other open-source closed-loop op
     The use of Omnipod pumps with Trio is not supported by Insulet, although they are aware it is happening. Do not call Insulet asking for help with your Trio build, setup, or operation. You are fully responsible for your use of Trio and do so at your own risk. Please read these documents and familiarize yourself with Trio before using the app.
 
 #### Omnipod 5
-!!! warning "Internet Required for First Use"
-    
-    Internet access is required for online authentication the very first time you pair an Omnipod 5 pod with Trio. Once authenticated, all future Omnipod 5 pods will pair offline. If you switch to a new iPhone, however, Internet access will once again be required to authenticate the first Omnipod 5 pod.
 
-The Omnipod 5 pods were launched in 2022 and use Bluetooth, so they connect directly to the phone and don't require a RileyLink or similar device. The Omnipod 5 pods are designed to be used with SmartAdjust, an automated looping algorithm that runs on the pod and connects directly to a CGM. This algorithm is only available when used with the official Omnipod 5 app or Controller. When paired with Trio, the Omnipod 5 pod will not connect to a CGM and only receive commands (automated and manual) from the Trio app running on an iPhone. If you want to use the SmartAdjust algorithm on the pod, you have to pair a brand new pod with the Omnipod 5 app or Controller. To reiterate: your Omnipod 5 pod and CGM must both be in-range of and connected to your iPhone running Trio in order for automated looping to occur.
+Omnipod 5 pods connect directly to your iPhone over Bluetooth.
+
+Trio takes the place of the Omnipod 5 app or Controller. It reads your CGM and tells the pod how much insulin to give. The Omnipod 5 system's own automated mode is not used.
+
+Keep your iPhone near you. Trio can only adjust your insulin while the phone is in range of both the pod and your CGM.
+
+You cannot move a pod you are wearing between Trio and the Omnipod 5 app or Controller. To switch, start a new pod.
+
+!!! warning "Internet required for your first pod"
+    You need internet access to pair your first Omnipod 5 pod with Trio. After that, new pods pair without it. If you switch to a new iPhone, you need internet access again for the first pod.
+
+![Omnipod 5 pod from above, and its underside with the clear tab](img/pod-clear-tab.png){width="450"}
+{align=center}
 
 #### Omnipod DASH
 
-The DASH Pods were launched in 2019 and use Bluetooth, so they don't require a RileyLink or similar device as they connect directly to the phone. DASH Pods are easy to identify with their blue tab instead of the clear tab used on Eros and Omnipod 5.
+The DASH Pods were launched in 2019 and use Bluetooth, so they connect directly to the phone. DASH Pods are easy to identify with their blue tab instead of the clear tab used on Eros and Omnipod 5.
 
-![dash](img/dash.png)
+![DASH pod from above, and its underside with the blue tab](img/pod-blue-tab.png){width="450"}
 {align=center}
 
 #### Omnipod Eros
 
-Eros pods were launched in 2013 and continue to be sold by Insulet. As of December 2023, they are no longer available in the US but are obtainable in other countries for now. Eros pods are also referred to as "Omnipod System", "Omnipod Classic", or "Gen3". The Eros uses radio waves for communication between the Pod and the PDM. The iPhone does not support these radio waves, so in order to use Eros with Trio, you need to get a separate device that can translate radio waves to Bluetooth. These devices are called RileyLink, EmaLink, etc.
+Eros is the original Omnipod, also called "Omnipod Classic", "Omnipod System", or "Gen3". Many countries have stopped selling it, but some still might.
 
-![eros](img/eros.png){width="250"}
+Eros pods communicate by radio signals that an iPhone cannot use. You also need a RileyLink, OrangeLink, or EmaLink, a small device that you keep near you so your iPhone can talk to the pod. You can buy an OrangeLink from [GetRileyLink](https://getrileylink.org/product/orangelink), or look for a used device in the [Looping in a time of covid](https://www.facebook.com/groups/1087611668259945/) Facebook group.
+
+![Eros pod from above, and its underside with the clear tab](img/pod-clear-tab.png){width="450"}
 {align=center}
 
 ### Sooil Dana pumps
-
-**Every Dana pump has built-in BLE communications. Therefore, no RileyLink-compatible device is needed to use Dana-i / DanaRS-v3 with the *Trio* app.**
 
 #### Dana-i
 
@@ -55,8 +64,8 @@ The Dana-i is the latest and greatest from the Korean pump manufacturer *Sooil*,
 
 #### DanaRS
 
-The DanaRS was first released in 2002, with firmware version v1, which is not supported at this time. Only firmware version v3 and onwards are supported with the *Trio* app.
-[Check here](https://loopkit.github.io/loopdocs/loop-3/add-pump/#dana-i-danars-v3) to see how to check your firmware version. If you do have v1, though, please reach out to the Trio development team if you're interested in helping v1 get supported by running some tests.
+The first DanaRS pumps have firmware version v1, which is not supported at this time. Only firmware version v3 and onwards are supported with the *Trio* app.
+[Check here](https://loopkit.github.io/loopdocs/setup/add-pump/#check-dana-pump-version) to see how to check your firmware version. If you do have v1, though, please reach out to the Trio development team if you're interested in helping v1 get supported by running some tests.
 
 ![DanaRS-v3](img/danars.png){width="250"}
 {align="center"}
@@ -65,9 +74,6 @@ The DanaRS was first released in 2002, with firmware version v1, which is not su
 
 !!! info "Supported Medtrum Models"
     Both the 200U (MD0201, MD0202 & MD8201) and 300U (MD8301) versions are supported.
-
-**Every Medtrum patch pump has built-in BLE communications. Therefore, no RileyLink-compatible device is needed to use Medtrum patch pump with the *Trio* app.**
-
 
 The Medtrum patch pump is the second tubeless pump option available to the *Trio* app.
 The patch pump is 13.8gram, 40.5mm X 31.5mm x 11.5mm, making it the smallest and most discreet patch pump on the market as of now.
@@ -78,8 +84,8 @@ It uses a 90-degree steel cannula instead of the Teflon cannula of the Omnipods,
 
 ### Medtronic Pumps
 
-![pump](img/pump.png)
-{align=center}
+![Two Medtronic MiniMed Paradigm pumps](img/pump.png){width="250"}
+{align="center"}
 
 There are a number of Medtronic insulin pumps manufactured between 2006 – 2012 which are Trio compatible.  Compatibility has two requirements: (1) pump model and (2) firmware.
 
@@ -89,7 +95,7 @@ There are a number of Medtronic insulin pumps manufactured between 2006 – 2012
 * Medtronic Worldwide Veo 554 or 754 (firmware 2.6A or lower)
 * Medtronic Canadian/Australian Veo 554 or 754 (firmware 2.7A or lower)
 
-If you have one of the pumps listed above, you are good to go on Trio! Congrats!
+If you have one of the pumps listed above, you can use it with Trio. You also need a RileyLink, OrangeLink, or EmaLink, a small device that you keep near you so your iPhone can talk to the pump. You can buy an OrangeLink from [GetRileyLink](https://getrileylink.org/product/orangelink), or look for a used device in the [Looping in a time of covid](https://www.facebook.com/groups/1087611668259945/) Facebook group.
 
 #### Medtronic Pump Model
 
@@ -200,20 +206,22 @@ Medtronic will not typically sell pump supplies directly to customers who have y
 ![tandem_mobi](img/tandem-mobi.png){width="250"}
 {align=center}
 
-!!! warning "Beta"
-    * Tandem Mobi support is included in Trio starting with version 1.1.0. In the in-app pump selection menu, it is listed as "Tandem Mobi (Beta)".
-    * The Tandem Mobi pump driver is still a beta. It delivers insulin, and it has had less real-world use than the other pump drivers. We encourage most people to wait while experienced users test this implementation.
-    * We encourage anyone interested in using the Tandem Mobi with Trio to read [these FAQs](https://nightscout.github.io/tandem-mobi/open-beta.html) first.
+!!! warning "New in Trio 1.1.0"
+    Trio's Tandem Mobi pump driver has had less real-world use than the other pump drivers. We encourage anyone interested in using the Tandem Mobi with Trio to read [these FAQs](https://nightscout.github.io/tandem-mobi/open-beta.html) first.
 
-!!! info "Known Limitations"
-    * The Tandem Mobi pump will either vibrate or beep every 5 minutes when using Trio, Loop, or AndroidAPS. This is a hard technical limitation due to the current behavior of the pump which open-source developers cannot bypass at this time. The pump either makes an audible beep or a vibration (which you choose is user-configurable) in response to every Temp Basal, Bolus, or other insulin-delivery command. During testing, some users found the vibration motor to be more audible than the beep, which can be partially muffled through clothing and device placement. We are hopeful that a future pump software release will give users the ability to turn this off.
+!!! info "The Mobi beeps or vibrates about every 5 minutes"
+    The pump makes a sound or vibrates each time Trio changes your insulin delivery. You can choose which, but you cannot turn both off. This comes from the pump itself, so it is the same with Loop and AndroidAPS.
 
-The Tandem Mobi uses Bluetooth, so it connects directly to the phone and does not require a RileyLink or similar device. Trio talks to the pump directly. It does not go through the Tandem mobile app.
+    Some testers found the vibration louder than the beep. Wearing the pump under clothing can muffle the beep a little.
 
-Things to know before you choose a Tandem Mobi for Trio:
+Trio connects to the Mobi over Bluetooth, so you do not need the Tandem app.
 
-* **You need the Mobi charging pad to pair.** Pairing with Trio only works while the pump is on its charging pad. You will also need the charging pad any time you have to pair again, for example after deleting the pump from Trio or moving to a new phone. Keep the charging pad where you can get to it.
-* **You need the pump's 6-digit pairing code (PIN).** It is printed on the inside of the cartridge area of the pump, labeled "PIN".
-* **The pump can only be paired with one app.** Before pairing with Trio, the pump must be unpaired from any other app (including the Tandem mobile app) and removed from the iPhone's saved Bluetooth device list.
-* **Trio turns Control-IQ off.** Control-IQ is Tandem's own automated insulin delivery algorithm that runs on the pump. If Control-IQ is on when you pair, Trio tells you and turns it off during setup, so that Trio's algorithm controls insulin delivery instead. The two algorithms are not used at the same time.
-* **Recalled pumps cannot be used.** If Trio recognizes the pump's serial number as part of an FDA Class 1 device recall, setup stops and that pump cannot be used with Trio.
+Before you choose a Mobi for Trio:
+
+* **Charging pad:** you need it every time you pair the pump, including after you delete the pump from Trio or move to a new phone.
+* **Pairing code:** you need the 6-digit PIN printed inside the pump's cartridge area.
+* **One app only:** unpair the pump from any other app, including Tandem's, before you pair it with Trio.
+* **Control-IQ:** Trio turns off Tandem's own automated insulin delivery during setup, because only one algorithm can control the pump at a time.
+* **Recalled pumps:** Trio will not set up a pump it recognizes as part of an FDA Class 1 recall.
+
+See [Tandem Mobi setup](../../../../configuration/settings/devices/pump.md#tandem-mobi) for step-by-step pairing instructions.

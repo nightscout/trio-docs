@@ -27,19 +27,21 @@
 3. In *Trio*, go to `Settings` > `Devices` > `Continuous Glucose Monitor` and select `xDrip4iOS`.
 4. Check that the glucose value and the time of the latest reading in *Trio* match *xDrip4iOS* before you rely on them.
 
+With *xDrip4iOS* version 7.0.0 or newer, *Trio* also shows sensor details such as sensor state and time remaining.
+
 ## Heartbeat: What Keeps Trio Looping
 
-*Trio* needs a regular signal, called a heartbeat, to wake up and run a loop cycle while the phone is locked or *Trio* is in the background. *Trio*'s CGM screen says it plainly: a heartbeat is required for closed loop.
+*Trio* needs a regular signal, called a heartbeat, to wake up and run a loop cycle while the phone is locked or *Trio* is in the background. A heartbeat is required for closed loop.
 
 With *xDrip4iOS*, the heartbeat works like this:
 
-- When *xDrip4iOS* is connected **directly to a Bluetooth CGM**, it shares that transmitter's address with *Trio*. *Trio* then connects to the same transmitter, and each new reading wakes *Trio*. *Trio*'s CGM screen shows the transmitter under **CGM address**.
-- When *xDrip4iOS* is in **follower mode** (for example, following *Nightscout* or Dexcom Share instead of a sensor), there is no transmitter for *Trio* to connect to. *Trio*'s CGM screen shows **CGM is not used as heartbeat**, and *Trio* may not loop while it is in the background.
+- When *xDrip4iOS* is connected **directly to a Bluetooth CGM**, it shares that transmitter's address with *Trio*. *Trio* then connects to the same transmitter, and each new reading wakes *Trio*. On *Trio*'s xDrip4iOS screen, **Heartbeat** shows **Enabled**. Tap it to see the transmitter's address.
+- When *xDrip4iOS* is in **follower mode** (for example, following *Nightscout* or Dexcom Share instead of a sensor), there is no transmitter for *Trio* to connect to. **Heartbeat** shows **Not used**, and *Trio* may not loop while it is in the background.
 
 There is nothing to turn on in *Trio* for the heartbeat. The `Heartbeat` option under `Keep-alive` in *xDrip4iOS* is a different feature: it helps *xDrip4iOS* itself check for new readings in follower mode, and it does not wake *Trio*.
 
 !!! warning "Check that Trio is looping"
-    After setup, lock your phone for a while, then confirm in *Trio* that loop cycles kept running. If *Trio*'s CGM screen shows **CGM is not used as heartbeat**, do not expect *Trio* to loop reliably in the background.
+    After setup, lock your phone for a while, then confirm in *Trio* that loop cycles kept running. If **Heartbeat** shows **Not used** on *Trio*'s xDrip4iOS screen, do not expect *Trio* to loop reliably in the background.
 
 ## Troubleshooting
 

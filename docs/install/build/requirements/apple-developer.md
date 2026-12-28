@@ -32,7 +32,7 @@ If you decide to use a **FREE** developer account, here's what you need to know:
 - You will have to do an extra step during the build process to remove Siri and Apple Push capabilities to build with free accounts. Because free accounts do not have access to Apple Push notifications, you will also not be able to use Remote Commands through Nightscout.
 
 !!! important "Most Libre Sensors Require a Paid Account"
-    Pairing a sensor directly to *Trio* — Libre 2 / 2 Plus using Libre 2 Direct, or Libre 3 / 3 Plus — requires the Near Field Communication (NFC) capability, because your phone must scan the sensor itself to start it. That capability is not available with a free account. Each new sensor needs its own scan, not just the first one, so this is not a step you can work around.
+    Pairing a sensor directly to *Trio* — Libre 2 / 2 Plus using Libre 2 Direct, or Libre 3 / 3 Plus — requires the Near Field Communication (NFC) capability, because your phone must scan the sensor itself to pair it. That capability is not available with a free account. Each new sensor needs its own scan, not just the first one, so this is not a step you can work around.
 
     Libre 1 and Libre 2 / 2 Plus sensors read through a third-party transmitter (Miao Miao, Bubble, etc. — now uncommon) do not use your phone's NFC and can be used with a free account. Some Libre models cannot be used with *Trio* at all — see [Compatible CGM](devices/cgm.md).
 

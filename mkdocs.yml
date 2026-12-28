@@ -133,6 +133,7 @@ extra_css:
 
 extra_javascript:
   - assets/javascripts/disable-instant-if-translated.js
+  - assets/javascripts/filmstrip.js
   - assets/javascripts/mathjax.js
   - assets/javascripts/mkdocs-exporter.js
   - https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.min.js
