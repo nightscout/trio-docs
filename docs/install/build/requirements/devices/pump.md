@@ -48,7 +48,7 @@ The DASH Pods were launched in 2019 and use Bluetooth, so they connect directly 
 
 Eros is the original Omnipod, also called "Omnipod Classic", "Omnipod System", or "Gen3". Many countries have stopped selling it, but some still might.
 
-Eros pods communicate by radio signals that an iPhone cannot use. You also need a RileyLink, OrangeLink, or EmaLink, a small device that you keep near you so your iPhone can talk to the pod.
+Eros pods communicate by radio signals that an iPhone cannot use. You also need a RileyLink, OrangeLink, or EmaLink, a small device that you keep near you so your iPhone can talk to the pod. You can buy an OrangeLink from [GetRileyLink](https://getrileylink.org/product/orangelink), or look for a used device in the [Looping in a time of covid](https://www.facebook.com/groups/1087611668259945/) Facebook group.
 
 ![Eros pod from above, and its underside with the clear tab](img/pod-clear-tab.png){width="450"}
 {align=center}
@@ -95,7 +95,7 @@ There are a number of Medtronic insulin pumps manufactured between 2006 – 2012
 * Medtronic Worldwide Veo 554 or 754 (firmware 2.6A or lower)
 * Medtronic Canadian/Australian Veo 554 or 754 (firmware 2.7A or lower)
 
-If you have one of the pumps listed above, you can use it with Trio. You also need a RileyLink, OrangeLink, or EmaLink, a small device that you keep near you so your iPhone can talk to the pump.
+If you have one of the pumps listed above, you can use it with Trio. You also need a RileyLink, OrangeLink, or EmaLink, a small device that you keep near you so your iPhone can talk to the pump. You can buy an OrangeLink from [GetRileyLink](https://getrileylink.org/product/orangelink), or look for a used device in the [Looping in a time of covid](https://www.facebook.com/groups/1087611668259945/) Facebook group.
 
 #### Medtronic Pump Model
 
