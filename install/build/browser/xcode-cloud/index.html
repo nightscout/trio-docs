@@ -554,10 +554,19 @@
 </a>
 </li>
 <li class="md-nav__item">
-<a class="md-nav__link" href="#using-github-and-xcode-cloud-side-by-side">
+<a class="md-nav__link" href="#add-the-build-to-your-testflight-group">
 <span class="md-ellipsis">
       
-        Using GitHub and Xcode Cloud side by side
+        Add the build to your TestFlight group
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#turn-off-your-github-build">
+<span class="md-ellipsis">
+      
+        Turn off your GitHub build
       
     </span>
 </a>
@@ -740,10 +749,19 @@
 </a>
 </li>
 <li class="md-nav__item">
-<a class="md-nav__link" href="#using-github-and-xcode-cloud-side-by-side">
+<a class="md-nav__link" href="#add-the-build-to-your-testflight-group">
 <span class="md-ellipsis">
       
-        Using GitHub and Xcode Cloud side by side
+        Add the build to your TestFlight group
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#turn-off-your-github-build">
+<span class="md-ellipsis">
+      
+        Turn off your GitHub build
       
     </span>
 </a>
@@ -808,8 +826,9 @@
 <p>This is for you if you already build <em>Trio</em> with a browser, so that <em>Trio</em> is in your <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em>. If you have never built <em>Trio</em>, follow the <a href="../browser-build-overview/" target="_blank">Browser Build Overview</a> first. <em><abbr title="program used to build an app">Xcode</abbr> Cloud</em> uses the same <em>App Store Connect</em> app, <abbr title="names of modules found on your Apple Developer Identifiers page that are required for GitHub build method">Identifiers</abbr> and <abbr title="a unique identifier that Apple users for a given app, yours has your TEAMID embedded in it">App Group</abbr>.</p>
 <p>You need:</p>
 <ul>
-<li>your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> username and your <code>Trio</code> <code>fork</code></li>
+<li>your <code>Trio</code> <code>fork</code>, and the name in its web address: the part between <code>github.com/</code> and <code>/Trio</code></li>
 <li>the <em>Apple</em> Account you use to build <em>Trio</em></li>
+<li>no agreements waiting for you at <em>Apple</em>. In <a href="https://appstoreconnect.apple.com" target="_blank"><em>App Store Connect</em></a>, open <code>Business</code> and accept any that are waiting. Otherwise you may be stopped later</li>
 <li>an iPhone with the <em>Safari</em> and <em>Shortcuts</em> apps. On a computer, you can use a bookmark instead: see <a href="#no-iphone-at-hand">No iPhone at hand</a></li>
 </ul>
 <p>Your <code>fork</code> must contain the folder <code>ci_scripts</code>. <em><abbr title="program used to build an app">Xcode</abbr> Cloud</em> cannot build <em>Trio</em> without it. The form checks this for you and stops if the folder is missing.</p>
@@ -834,22 +853,24 @@
 <ol>
 <li><strong>Update your <code>fork</code>.</strong> On <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em>, open your <code>Trio</code> <code>fork</code>, tap <code>Sync fork</code>, then <code>Update branch</code></li>
 <li><strong>Add the shortcut.</strong><ul>
-<li>Tap <code>Download the shortcut</code> in the guide, then <code>Download</code></li>
-<li>Open the downloaded file <strong>Set Up Trio Builds</strong> from <em>Safari's</em> downloads or from the <em>Files</em> app</li>
-<li>The <em>Shortcuts</em> app opens. Tap <code>Add Shortcut</code></li>
+<li>Tap <code>Download the shortcut</code> in the guide, then <code>Download</code>. It can look as if nothing happened, but you do not need to tap it again</li>
+<li>Open the <em>Files</em> app, then <code>Downloads</code>, and tap <strong>Set Up Trio Builds</strong></li>
+<li>The <em>Shortcuts</em> app opens. Tap <code>Add Shortcut</code>. If you then see a list of actions, tap <code>Done</code> and do not change anything</li>
 <li>Open the <em>Settings</em> app and go to <code>Apps</code>, <code>Shortcuts</code>, <code>Advanced</code>. Turn on <code>Allow Running Scripts</code>. You can turn it off again when you finish</li>
 </ul>
 </li>
 <li><strong>Sign in to <em>App Store Connect</em>.</strong> Tap <code>Open App Store Connect</code> in the guide and sign in with the <em>Apple</em> Account you use to build <em>Trio</em>. Stay on that page</li>
 <li><strong>Run the shortcut on that page.</strong><ul>
-<li>Tap the menu button beside the address, then <code>Share</code>, and choose <strong>Set Up Trio Builds</strong>. If it is not in the list, the shortcut has not been added yet</li>
-<li>Enter your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> username, then choose <code>main</code> (the released version) or <code>dev</code> (the development version)</li>
+<li>Tap the menu button beside the address, then <code>Share</code>. On older iPhone software, <code>Share</code> is at the bottom of the screen. Tap <code>View More</code> if you see it, then choose <strong>Set Up Trio Builds</strong>. If it is not in the list, the shortcut has not been added yet</li>
+<li>When it asks for your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> username, enter the name from your <code>fork</code>'s web address. For <code>https://github.com/my-name/Trio</code>, that is <code>my-name</code>.</li>
+<li>Choose <code>main</code> (the released version) or <code>dev</code> (the development version)</li>
 <li>Your iPhone asks whether the shortcut may connect to <code>api.github.com</code> and to <code>apple.com</code>. Tap <code>Allow</code> each time. It uses <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> to look for the <code>ci_scripts</code> folder in your <code>fork</code>, and <em>Apple's</em> site to show the form</li>
 </ul>
 </li>
 <li><strong>Check.</strong> In the form, tap <code>Check</code>. This looks everything up and changes nothing<ul>
 <li>If it says your <code>fork</code> has no build script, sync your <code>fork</code> as in step 1 and run the shortcut again</li>
-<li>If it shows <code>Connect GitHub</code>, tap that and allow your <code>Trio</code> <code>fork</code> only. When <em>Apple</em> says it is connected, go back to the form with <em>Safari's</em> tabs button and tap <code>Check</code> again</li>
+<li>If it shows <code>Connect GitHub</code>, tap that. <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> opens. If it shows a list of accounts, choose the one that has your <code>Trio</code> <code>fork</code>. Then choose <code>Only select repositories</code>, select <code>Trio</code>, and tap <code>Install</code></li>
+<li>When it says <em><abbr title="program used to build an app">Xcode</abbr> Cloud</em> is connected, go back to the form with <em>Safari's</em> tabs button, not the back button, and tap <code>Check</code> again. If the form is gone, run the shortcut again</li>
 </ul>
 </li>
 <li><strong>Set up.</strong> Tap <code>Set up Xcode Cloud</code> and wait for <code>Done</code></li>
@@ -857,23 +878,39 @@
 <h3 id="build">Build<a class="headerlink" href="#build" title="Link to this section for reference">¶</a></h3>
 <ol>
 <li>In the same form, tap <code>Start a build</code></li>
-<li>When the build finishes, <em>Trio</em> appears in <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em>. Install it from there when you are ready: see <a href="../install-from-testflight/" target="_blank">Install Trio from <abbr title="a method to distribute apps without direct connection">TestFlight</abbr></a></li>
+<li>When the build finishes, <a href="#add-the-build-to-your-testflight-group">add it to your <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> group</a>. Until you do, it does not show up on your phone</li>
+<li>Install it from <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> when you are ready: see <a href="../install-from-testflight/" target="_blank">Install Trio from <abbr title="a method to distribute apps without direct connection">TestFlight</abbr></a></li>
 </ol>
 <p>To watch the build, open <a href="https://appstoreconnect.apple.com/apps" target="_blank"><em>App Store Connect</em></a>, choose your <em>Trio</em> app, then <code>Xcode Cloud</code>.</p>
 <div class="admonition important">
 <p class="admonition-title">Builds do not start by themselves</p>
-<p><em><abbr title="program used to build an app">Xcode</abbr> Cloud</em> only builds when you start a build. A <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> build expires after 90 days, so build again before then.</p>
-<p>To build again later: sync your <code>fork</code>, run the shortcut the same way, tap <code>Check</code>, then <code>Start a build</code>.</p>
+<p><em><abbr title="program used to build an app">Xcode</abbr> Cloud</em> only builds when you start a build. A <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> build expires after 90 days, so build again before then. Put a reminder in your calendar to build every month.</p>
+<p>To build again later: sync your <code>fork</code>, run the shortcut the same way, tap <code>Check</code>, then <code>Start a build</code>. When it finishes, add the new build to your <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> group.</p>
 </div>
-<h3 id="using-github-and-xcode-cloud-side-by-side">Using <abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> and <abbr title="program used to build an app">Xcode</abbr> Cloud side by side<a class="headerlink" href="#using-github-and-xcode-cloud-side-by-side" title="Link to this section for reference">¶</a></h3>
-<p>You can keep your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> build. The two do not get in each other's way, with two things to watch:</p>
+<h3 id="add-the-build-to-your-testflight-group">Add the build to your <abbr title="a method to distribute apps without direct connection">TestFlight</abbr> group<a class="headerlink" href="#add-the-build-to-your-testflight-group" title="Link to this section for reference">¶</a></h3>
+<p><em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> only offers a build to the people in a group that has that build. You must add every <em><abbr title="program used to build an app">Xcode</abbr> Cloud</em> build to your group yourself. This is <em>Apple's</em> rule, even if your group has <code>Enable automatic distribution</code> checked: that setting does not include <em><abbr title="program used to build an app">Xcode</abbr> Cloud</em> builds.</p>
+<ol>
+<li>Open <a href="https://appstoreconnect.apple.com/apps" target="_blank"><em>App Store Connect</em></a> and choose your <em>Trio</em> app</li>
+<li>Open the <code>TestFlight</code> tab and wait until the new build is in the list</li>
+<li>Under <code>Internal Testing</code>, choose your group. This is the group you made when you first set up <em>Trio</em>: see <a href="../actions/prepare-testflight/#configure-testflight-group-for-the-app" target="_blank">Configure <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> Group for the App</a></li>
+<li>Tap the plus button next to <code>Builds</code> and add the new build</li>
+</ol>
+<p>After a few minutes, the build is in the <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> app for everyone in the group.</p>
+<h3 id="turn-off-your-github-build">Turn off your <abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr> build<a class="headerlink" href="#turn-off-your-github-build" title="Link to this section for reference">¶</a></h3>
+<p>Once a build from <em><abbr title="program used to build an app">Xcode</abbr> Cloud</em> is on your phone, turn off the <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> build. If you use both, two builds could get the same build number, and <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> refuses the second one.</p>
+<p>In your <code>fork</code> on <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em>, open <code>Actions</code>, choose <code>4. Build Trio</code>, tap the <code>...</code> menu, then <code>Disable workflow</code>. To build with <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> again later, choose <code>Enable workflow</code> in the same place.</p>
+<p>If you do switch between the two:</p>
 <ul>
-<li>Do not run a <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> build and an <em><abbr title="program used to build an app">Xcode</abbr> Cloud</em> build at the same time. Both could pick the same build number, and <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> refuses the second upload</li>
+<li>Do not run a <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> build and an <em><abbr title="program used to build an app">Xcode</abbr> Cloud</em> build at the same time</li>
 <li><em><abbr title="program used to build an app">Xcode</abbr> Cloud</em> counts its own build numbers and does not see your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> builds. After a <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> build, set the next number before you build with <em><abbr title="program used to build an app">Xcode</abbr> Cloud</em> again: in <em>App Store Connect</em>, choose your <em>Trio</em> app, then <code>Xcode Cloud</code>, <code>Settings</code>, <code>Build Number</code>, and set <code>Next Build Number</code> above the highest build number you see in <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em>. Otherwise <em><abbr title="program used to build an app">Xcode</abbr> Cloud</em> builds the app and <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> then refuses the upload</li>
 </ul>
 <p>Going the other way needs nothing: a <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> build continues after the highest build number, including those from <em><abbr title="program used to build an app">Xcode</abbr> Cloud</em>.</p>
 <h3 id="customizations">Customizations<a class="headerlink" href="#customizations" title="Link to this section for reference">¶</a></h3>
-<p><em><abbr title="program used to build an app">Xcode</abbr> Cloud</em> builds your <code>fork</code> as it is and applies the files in its <code>patches</code> folder, as <code>4. Build Trio</code> does. A patch that does not apply stops the build. See <a href="../browser-customizations/" target="_blank">Customizations</a>.</p>
+<p><em><abbr title="program used to build an app">Xcode</abbr> Cloud</em> uses the code in your <code>fork</code>, including any changes you committed to it, and applies the files in its <code>patches</code> folder. A patch that does not apply stops the build.</p>
+<div class="admonition warning">
+<p class="admonition-title">Customizations in <code>build_trio.yml</code> are not included</p>
+<p>The <code>build_trio.yml</code> file has instructions that only <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> follows. If you added <a href="../browser-customizations/" target="_blank">Customizations</a> there, <em><abbr title="program used to build an app">Xcode</abbr> Cloud</em> skips them without telling you, and you get <em>Trio</em> without your changes. To keep them, build with <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em>.</p>
+</div>
 <h3 id="no-iphone-at-hand">No iPhone at hand<a class="headerlink" href="#no-iphone-at-hand" title="Link to this section for reference">¶</a></h3>
 <p>On a computer, the guide offers a bookmark in place of the shortcut. Open its section <strong>No iPhone handy, or the shortcut doesn't work?</strong> and follow the steps there. The bookmark opens the same form. It cannot look for the <code>ci_scripts</code> folder, so make sure your <code>fork</code> is up to date first.</p>
 <h3 id="if-something-goes-wrong">If something goes wrong<a class="headerlink" href="#if-something-goes-wrong" title="Link to this section for reference">¶</a></h3>
@@ -881,7 +918,8 @@
 <li><strong>The form says your <code>fork</code> has no build script:</strong> your <code>fork</code> is not up to date, or its version of <em>Trio</em> does not support <em><abbr title="program used to build an app">Xcode</abbr> Cloud</em> yet. Sync your <code>fork</code> and try again</li>
 <li><strong>The form stops with an error:</strong> nothing was broken. Tap <code>Check</code> again. If the <em><abbr title="program used to build an app">Xcode</abbr> Cloud</em> setup was already created, the form continues from there</li>
 <li><strong>The build fails in <em><abbr title="program used to build an app">Xcode</abbr> Cloud</em>:</strong> open the build in <em>App Store Connect</em> and look at the step that failed. Ask for help with that message: see <a href="../browser-build-errors/#where-to-get-help-with-browser-build" target="_blank">Where to Get Help with Browser Build</a></li>
-<li><strong>You would rather go back:</strong> keep using <code>4. Build Trio</code> on <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em>. Setting up <em><abbr title="program used to build an app">Xcode</abbr> Cloud</em> does not change your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> build</li>
+<li><strong>The build finished but is not in the <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> app on your phone:</strong> <a href="#add-the-build-to-your-testflight-group">add it to your <em><abbr title="a method to distribute apps without direct connection">TestFlight</abbr></em> group</a></li>
+<li><strong>You would rather go back:</strong> use <code>4. Build Trio</code> on <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> again. If you turned it off, <a href="#turn-off-your-github-build">enable it first</a></li>
 </ul>
 </article>
 </div>
