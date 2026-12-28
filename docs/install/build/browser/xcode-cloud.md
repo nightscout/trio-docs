@@ -84,7 +84,10 @@ Going the other way needs nothing: a *GitHub* build continues after the highest 
 
 ### Customizations
 
-*Xcode Cloud* builds your `fork` as it is and applies the files in its `patches` folder, as `4. Build Trio` does. A patch that does not apply stops the build. See [Customizations](browser-customizations.md){: target="_blank" }.
+*Xcode Cloud* uses the code in your `fork`, including any changes you committed to it, and applies the files in its `patches` folder. A patch that does not apply stops the build.
+
+!!! warning "Customizations in `build_trio.yml` are not included"
+    The `build_trio.yml` file has instructions that only *GitHub* follows. If you added [Customizations](browser-customizations.md){: target="_blank" } there, *Xcode Cloud* skips them without telling you, and you get *Trio* without your changes. To keep them, build with *GitHub*.
 
 ### No iPhone at hand
 
