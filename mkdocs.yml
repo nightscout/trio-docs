@@ -271,6 +271,7 @@ nav:
               - Browser Build Errors: install/build/browser/browser-build-errors.md
               - Customizations: install/build/browser/browser-customizations.md
               - Update with Browser: install/build/browser/browser-update.md
+              - Build with Xcode Cloud: install/build/browser/xcode-cloud.md
               - Build Dev with Browser: install/build/browser/build-dev-with-browser.md
           - Build with Mac:
               - Mac Build Overview: install/build/mac/overview.md
