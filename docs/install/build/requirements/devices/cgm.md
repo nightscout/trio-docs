@@ -62,7 +62,7 @@ Stelo works with both options described [above](#dexcom-g7-one).
 
 ## Glucose Simulator
 
-The Glucose Simulator adds artificial CGM readings to the screen so you can see how your readings might look in the app. When using this CGM option, you cannot manually influence the readings shown to reflect a desired glucose response. Actions taken by the Trio algorithm also do not affect the CGM readings in the Glucose Simulator. They are for visual purposes only. For this reason, using the Glucose Simulator will not help you understand how the algorithm influences blood sugars.
+The Glucose Simulator adds artificial CGM readings to the screen so you can see how your readings might look in the app. When using this CGM option, you cannot manually influence the readings shown to reflect a desired glucose response. Actions taken by the Trio algorithm also do not affect the CGM readings in the Glucose Simulator. They are for visual purposes only. For this reason, using the Glucose Simulator will not help you understand how the algorithm influences glucose.
 
 !!! warning
     
@@ -135,10 +135,10 @@ Trio supports both the Eversense E3 (90 days & 180 days) and the Eversense 365 (
 {align="center"}
 
 Trio supports the Accu-Chek SmartGuide CGM. This is a 14-day CGM from Roche.
-It requires 2 calibrations: one after 12h and one 0.5-2.5h after the first calibrations.
+It requires 2 calibrations: one after 12h and one 0.5-2.5h after the first calibration.
 These calibrations are required, but can be done within Trio.
 
-You can use this CGM with one Trio (including calibrating the CGM) or use it along side the official [SmartGuide app](https://apps.apple.com/nl/app/accu-chek-smartguide-app/id6503455257) and [SmartGuide Predict app](https://apps.apple.com/nl/app/accu-chek-smartguide-predict/id6504021989). 
+You can use this CGM with Trio alone, including for calibration, or alongside the official [SmartGuide app](https://apps.apple.com/nl/app/accu-chek-smartguide-app/id6503455257) and [SmartGuide Predict app](https://apps.apple.com/nl/app/accu-chek-smartguide-predict/id6504021989). 
 
 ## Syai Ultra
 

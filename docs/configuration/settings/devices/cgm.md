@@ -391,7 +391,7 @@ Continue to [Connect Watch](smart-watch.md) _OR_ return to [New User Setup](../.
 
 Open `Settings` > `Devices` > `Continuous Glucose Monitor` and tap your CGM.
 
-- **Calibrating:** "Next calibration in" shows when the next calibration is due. The Eversense 365 needs one a week after its first two weeks. Take a fingerstick when your glucose is steady, then tap "Calibrate transmitter" and enter the value.
+- **Calibrating:** "Next calibration in" shows when the next calibration is due. After its first two weeks, the Eversense 365 needs one every week. Take a fingerstick when your glucose is steady, then tap "Calibrate transmitter" and enter the value.
 - **Charging:** check the battery level on the same screen and charge the transmitter often, for example at the same time each day.
 - **Sharing:** tap "DMS Settings" to upload your readings to Eversense and invite followers to the Eversense NOW app. Some readings may not be uploaded, so do not rely on this as the only way for someone to follow you.
 
