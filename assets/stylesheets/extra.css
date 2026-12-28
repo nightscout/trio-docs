@@ -283,3 +283,142 @@
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
+
+/*
+ * Filmstrip: a row of phone screenshots that scrolls sideways, with the step text under each one
+ *
+ * <div class="filmstrip" markdown>
+ * <div markdown>
+ * ![Alt text](img/screen.png){ data-gallery="name" }
+ *
+ * **Step 3**
+ * Text for this step.
+ * </div>
+ * </div>
+ */
+.md-typeset .filmstrip {
+  display: flex;
+  gap: 1.1rem;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  padding: 0.4rem 0.3rem 1rem;
+}
+.md-typeset .filmstrip > div {
+  flex: 0 0 10.4rem;
+  scroll-snap-align: start;
+}
+.md-typeset .filmstrip p {
+  margin: 0.7rem 0 0;
+  font-size: 0.72rem;
+  line-height: 1.45;
+}
+.md-typeset .filmstrip p:first-child {
+  margin-top: 0;
+}
+.md-typeset .filmstrip img {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  border: 5px solid #1b1b1f;
+  border-radius: 1.5rem;
+  box-shadow: 0 0 0 1px #6b6b75, 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+/*
+ * Filmstrip, one step at a time: filmstrip.js adds the frame, the arrows, and the "current" class.
+ * Without JavaScript, the plain row above is shown instead.
+ */
+.md-typeset .filmstrip-frame {
+  --card: 11.5rem;
+  --gap: 2.8rem;
+  position: relative;
+  margin: 1em 0;
+}
+.md-typeset .filmstrip-frame .filmstrip {
+  position: relative;
+  gap: var(--gap);
+  padding-inline: calc(50% - var(--card) / 2);
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.md-typeset .filmstrip-frame .filmstrip::-webkit-scrollbar {
+  display: none;
+}
+.md-typeset .filmstrip-frame .filmstrip > div {
+  flex-basis: var(--card);
+  scroll-snap-align: center;
+  opacity: 0.35;
+  transform: scale(0.86);
+  transform-origin: 50% 12.5rem;
+  transition: opacity 0.25s, transform 0.25s;
+}
+.md-typeset .filmstrip-frame .filmstrip > div.current {
+  opacity: 1;
+  transform: none;
+}
+.md-typeset .filmstrip-arrow {
+  position: absolute;
+  z-index: 1;
+  top: 11.8rem;
+  left: 50%;
+  display: grid;
+  place-items: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  margin-left: -1.1rem;
+  border-radius: 50%;
+  background: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+  box-shadow: var(--md-shadow-z2);
+  cursor: pointer;
+  transition: opacity 0.25s;
+}
+.md-typeset .filmstrip-arrow.prev {
+  transform: translateX(calc((var(--card) + var(--gap)) / -2));
+}
+.md-typeset .filmstrip-arrow.next {
+  transform: translateX(calc((var(--card) + var(--gap)) / 2));
+}
+.md-typeset .filmstrip-arrow svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  fill: currentColor;
+}
+.md-typeset .filmstrip-arrow:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 3px;
+}
+.md-typeset .filmstrip-arrow[aria-disabled="true"] {
+  opacity: 0;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .filmstrip-frame .filmstrip > div,
+  .md-typeset .filmstrip-arrow {
+    transition: none;
+  }
+}
+@media print {
+  .md-typeset .filmstrip {
+    flex-wrap: wrap;
+    overflow: visible;
+  }
+  .md-typeset .filmstrip > div {
+    flex-basis: 30%;
+    break-inside: avoid;
+  }
+  .md-typeset .filmstrip img {
+    box-shadow: none;
+  }
+  .md-typeset .filmstrip-arrow {
+    display: none;
+  }
+  .md-typeset .filmstrip-frame .filmstrip {
+    gap: 1.1rem;
+    padding-inline: 0.3rem;
+  }
+  .md-typeset .filmstrip-frame .filmstrip > div {
+    flex-basis: 30%;
+    opacity: 1;
+    transform: none;
+  }
+}
