@@ -71,12 +71,16 @@ Why? Trio is only as good as the information you give it. Basal, carb ratios, an
 
 Cracking of pumps for use with the Trio app is a significant undertaking. At the same time, developers are constantly monitoring pumps that could be integrated into Trio. Ultimately, cracking and creating drivers for these pumps requires multiple developers to devote significant amounts of their time. Realistically, it can take upwards of 12 months for new pump integration. Information on supported pumps can be found under [Compatible Pumps](../install/build/requirements/devices/pump.md#compatible-pumps).
 
+### Can I use a Tandem Mobi with Trio?
+
+Yes, since Trio 1.1.0. The Mobi has had less real-world use with Trio than the other pumps, so read [Tandem Mobi](../install/build/requirements/devices/pump.md#tandem-mobi) before you start, watch your glucose and insulin delivery closely, and keep your backup plan ready.
+
 ### I regularly go places without phone service or an internet connection. Will Trio work without these?
 
 Yes. Trio does not require internet or cell coverage to work. So long as the Trio user has Bluetooth enabled on the iPhone, the CGM and insulin pump will continue working in conjunction with Trio. 
 
 !!! warning
-    _If you have chosen a CGM source that requires the internet (i.e., Nightscout or Dexcom Share), users must maintain an internet connection. If you enter an area without internet, you will lose your CGM readings and Trio will stop looping._
+    _If you have chosen a CGM source that requires the internet (i.e., Nightscout), users must maintain an internet connection. If you enter an area without internet, you will lose your CGM readings and Trio will stop looping._
 
 ### Can I have someone follow my Trio app?
 
@@ -183,7 +187,7 @@ Trio can’t determine the glucose value when over 400mg/dL (22.2 mmol/L). This 
 
 ### What pods work with Trio?
 
-All 3 pod types are compatible with Trio. You can use Eros, DASH, or Omnipod 5 pods. Note that Omnipod 5 requires building a [feature branch](../install/build/requirements/devices/pump.md#omnipod-5) at this time.
+All 3 pod types are compatible with Trio. You can use Eros, DASH, or Omnipod 5 pods.
 
 ### Do I still need a PDM/Controller with Trio?
 
@@ -200,28 +204,25 @@ There is more communication between your phone and the pod than the PDM/Controll
 
 ### What CGMs are supported by Trio?
 
-The following CGM can be used with Trio:
+{%
+    include-markdown "includes/supported-cgms.md"
+     start="<!--include-markdown-supported-cgms-start-->"
+     end="<!--include-markdown-supported-cgms-end-->"
+%}
 
-* Dexcom G5
-* Dexcom G6 / ONE
-* Dexcom G7 / ONE+
-* FreeStyle Libre 1 / 2 / 2 Plus (limited Models)
-    * US Libre 1 10-day sensors via Transmitters
-    * US Libre 1 14-day sensors via Transmitters
-    * International Libre 1 sensors via Transmitters
-    * European Libre 2 / 2 Plus sensors via Transmitters
-    * European Libre 2 / 2 Plus sensors directly via Bluetooth
-* Freestyle Libre 3 / 3 Plus, all models, directly via Bluetooth (open beta, `dev` branch only)
-* Eversense E3 / 365 (open beta, `dev` branch only)
-* Accu-Chek SmartGuide (open beta, `dev` branch only)
+### Do I need the Dexcom app to use a Dexcom sensor with Trio?
 
-###What CGM apps can be used with Trio?
+No. Since Trio 1.1.0, Trio can connect directly to [Dexcom G6 / ONE](../configuration/settings/devices/cgm.md#dexcom-g6-one) and [Dexcom G7 / ONE+ / Stelo](../configuration/settings/devices/cgm.md#dexcom-g7-one-stelo). The Dexcom app must then not be connected to the same sensor or transmitter, and its alerts will not reach you, so set up Trio's own [Glucose Alarm Limits](../configuration/settings/notifications/trio-notifications.md#glucose-alarm-limits) first.
+
+If you prefer, you can keep using the Dexcom app and let Trio read the glucose values from it on the same phone.
+
+### What CGM apps can be used with Trio?
 
 **xDrip4iOS**  
 To use xDrip4iOS as a CGM source, you must build it yourself with the same Apple Developer account you used to build your Trio app. Please see the following for instructions on how to build xDrip4iOS yourself [here](../usage/ecosystem/xdrip4ios.md).  
 
 !!! tip
-    _If you use xDrip4iOS with the Dexcom G6/ONE, in Trio select `Dexcom G6` as the CGM source. Trio will intercept glucose readings directly from the transmitter._
+    _If you use xDrip4iOS with the Dexcom G6 / ONE, you can instead select `Dexcom G6 / ONE` as the CGM in Trio and pick "Listen to the Dexcom app" during setup._
     
 **Nightscout**  
 Yes. Nightscout can be used as a remote CGM source in Trio. However, this option should be avoided because it does not keep Trio running in the background like other CGM options. You will have to open Trio manually to make it run loop cycles.  
