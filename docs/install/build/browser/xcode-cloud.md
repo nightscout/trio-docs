@@ -17,8 +17,9 @@ This is for you if you already build *Trio* with a browser, so that *Trio* is in
 
 You need:
 
-* your *GitHub* username and your <code>Trio</code> `fork`
+* your <code>Trio</code> `fork`, and the name in its web address: the part between `github.com/` and `/Trio`
 * the *Apple* Account you use to build *Trio*
+* no agreements waiting for you at *Apple*. In [*App Store Connect*](https://appstoreconnect.apple.com){: target="_blank" }, open `Business` and accept any that are waiting. Otherwise you may be stopped later
 * an iPhone with the *Safari* and *Shortcuts* apps. On a computer, you can use a bookmark instead: see [No iPhone at hand](#no-iphone-at-hand)
 
 Your `fork` must contain the folder `ci_scripts`. *Xcode Cloud* cannot build *Trio* without it. The form checks this for you and stops if the folder is missing.
@@ -46,44 +47,65 @@ The guide has the buttons you need. These are its steps:
 
 1. **Update your `fork`.** On *GitHub*, open your <code>Trio</code> `fork`, tap `Sync fork`, then `Update branch`
 1. **Add the shortcut.**
-    * Tap `Download the shortcut` in the guide, then `Download`
-    * Open the downloaded file **Set Up Trio Builds** from *Safari's* downloads or from the *Files* app
-    * The *Shortcuts* app opens. Tap `Add Shortcut`
+    * Tap `Download the shortcut` in the guide, then `Download`. It can look as if nothing happened, but you do not need to tap it again
+    * Open the *Files* app, then `Downloads`, and tap **Set Up Trio Builds**
+    * The *Shortcuts* app opens. Tap `Add Shortcut`. If you then see a list of actions, tap `Done` and do not change anything
     * Open the *Settings* app and go to `Apps`, `Shortcuts`, `Advanced`. Turn on `Allow Running Scripts`. You can turn it off again when you finish
 1. **Sign in to *App Store Connect*.** Tap `Open App Store Connect` in the guide and sign in with the *Apple* Account you use to build *Trio*. Stay on that page
 1. **Run the shortcut on that page.**
-    * Tap the menu button beside the address, then `Share`, and choose **Set Up Trio Builds**. If it is not in the list, the shortcut has not been added yet
-    * Enter your *GitHub* username, then choose `main` (the released version) or `dev` (the development version)
+    * Tap the menu button beside the address, then `Share`. On older iPhone software, `Share` is at the bottom of the screen. Tap `View More` if you see it, then choose **Set Up Trio Builds**. If it is not in the list, the shortcut has not been added yet
+    * When it asks for your *GitHub* username, enter the name from your `fork`'s web address. For `https://github.com/my-name/Trio`, that is `my-name`.
+    * Choose `main` (the released version) or `dev` (the development version)
     * Your iPhone asks whether the shortcut may connect to `api.github.com` and to `apple.com`. Tap `Allow` each time. It uses *GitHub* to look for the `ci_scripts` folder in your `fork`, and *Apple's* site to show the form
 1. **Check.** In the form, tap `Check`. This looks everything up and changes nothing
     * If it says your `fork` has no build script, sync your `fork` as in step 1 and run the shortcut again
-    * If it shows `Connect GitHub`, tap that and allow your <code>Trio</code> `fork` only. When *Apple* says it is connected, go back to the form with *Safari's* tabs button and tap `Check` again
+    * If it shows `Connect GitHub`, tap that. *GitHub* opens. If it shows a list of accounts, choose the one that has your <code>Trio</code> `fork`. Then choose `Only select repositories`, select `Trio`, and tap `Install`
+    * When it says *Xcode Cloud* is connected, go back to the form with *Safari's* tabs button, not the back button, and tap `Check` again. If the form is gone, run the shortcut again
 1. **Set up.** Tap `Set up Xcode Cloud` and wait for `Done`
 
 ### Build
 
 1. In the same form, tap `Start a build`
-1. When the build finishes, *Trio* appears in *TestFlight*. Install it from there when you are ready: see [Install Trio from TestFlight](install-from-testflight.md){: target="_blank" }
+1. When the build finishes, [add it to your *TestFlight* group](#add-the-build-to-your-testflight-group). Until you do, it does not show up on your phone
+1. Install it from *TestFlight* when you are ready: see [Install Trio from TestFlight](install-from-testflight.md){: target="_blank" }
 
 To watch the build, open [*App Store Connect*](https://appstoreconnect.apple.com/apps){: target="_blank" }, choose your *Trio* app, then `Xcode Cloud`.
 
 !!! important "Builds do not start by themselves"
-    *Xcode Cloud* only builds when you start a build. A *TestFlight* build expires after 90 days, so build again before then.
+    *Xcode Cloud* only builds when you start a build. A *TestFlight* build expires after 90 days, so build again before then. Put a reminder in your calendar to build every month.
 
-    To build again later: sync your `fork`, run the shortcut the same way, tap `Check`, then `Start a build`.
+    To build again later: sync your `fork`, run the shortcut the same way, tap `Check`, then `Start a build`. When it finishes, add the new build to your *TestFlight* group.
 
-### Using GitHub and Xcode Cloud side by side
+### Add the build to your TestFlight group
 
-You can keep your *GitHub* build. The two do not get in each other's way, with two things to watch:
+*TestFlight* only offers a build to the people in a group that has that build. You must add every *Xcode Cloud* build to your group yourself. This is *Apple's* rule, even if your group has `Enable automatic distribution` checked: that setting does not include *Xcode Cloud* builds.
 
-* Do not run a *GitHub* build and an *Xcode Cloud* build at the same time. Both could pick the same build number, and *TestFlight* refuses the second upload
+1. Open [*App Store Connect*](https://appstoreconnect.apple.com/apps){: target="_blank" } and choose your *Trio* app
+1. Open the `TestFlight` tab and wait until the new build is in the list
+1. Under `Internal Testing`, choose your group. This is the group you made when you first set up *Trio*: see [Configure *TestFlight* Group for the App](actions/prepare-testflight.md#configure-testflight-group-for-the-app){: target="_blank" }
+1. Tap the plus button next to `Builds` and add the new build
+
+After a few minutes, the build is in the *TestFlight* app for everyone in the group.
+
+### Turn off your GitHub build
+
+Once a build from *Xcode Cloud* is on your phone, turn off the *GitHub* build. If you use both, two builds could get the same build number, and *TestFlight* refuses the second one.
+
+In your `fork` on *GitHub*, open `Actions`, choose `4. Build Trio`, tap the `...` menu, then `Disable workflow`. To build with *GitHub* again later, choose `Enable workflow` in the same place.
+
+If you do switch between the two:
+
+* Do not run a *GitHub* build and an *Xcode Cloud* build at the same time
 * *Xcode Cloud* counts its own build numbers and does not see your *GitHub* builds. After a *GitHub* build, set the next number before you build with *Xcode Cloud* again: in *App Store Connect*, choose your *Trio* app, then `Xcode Cloud`, `Settings`, `Build Number`, and set `Next Build Number` above the highest build number you see in *TestFlight*. Otherwise *Xcode Cloud* builds the app and *TestFlight* then refuses the upload
 
 Going the other way needs nothing: a *GitHub* build continues after the highest build number, including those from *Xcode Cloud*.
 
 ### Customizations
 
-*Xcode Cloud* builds your `fork` as it is and applies the files in its `patches` folder, as `4. Build Trio` does. A patch that does not apply stops the build. See [Customizations](browser-customizations.md){: target="_blank" }.
+*Xcode Cloud* uses the code in your `fork`, including any changes you committed to it, and applies the files in its `patches` folder. A patch that does not apply stops the build.
+
+!!! warning "Customizations in `build_trio.yml` are not included"
+    The `build_trio.yml` file has instructions that only *GitHub* follows. If you added [Customizations](browser-customizations.md){: target="_blank" } there, *Xcode Cloud* skips them without telling you, and you get *Trio* without your changes. To keep them, build with *GitHub*.
 
 ### No iPhone at hand
 
@@ -94,4 +116,5 @@ On a computer, the guide offers a bookmark in place of the shortcut. Open its se
 * **The form says your `fork` has no build script:** your `fork` is not up to date, or its version of *Trio* does not support *Xcode Cloud* yet. Sync your `fork` and try again
 * **The form stops with an error:** nothing was broken. Tap `Check` again. If the *Xcode Cloud* setup was already created, the form continues from there
 * **The build fails in *Xcode Cloud*:** open the build in *App Store Connect* and look at the step that failed. Ask for help with that message: see [Where to Get Help with Browser Build](browser-build-errors.md#where-to-get-help-with-browser-build){: target="_blank" }
-* **You would rather go back:** keep using `4. Build Trio` on *GitHub*. Setting up *Xcode Cloud* does not change your *GitHub* build
+* **The build finished but is not in the *TestFlight* app on your phone:** [add it to your *TestFlight* group](#add-the-build-to-your-testflight-group)
+* **You would rather go back:** use `4. Build Trio` on *GitHub* again. If you turned it off, [enable it first](#turn-off-your-github-build)
