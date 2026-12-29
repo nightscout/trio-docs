@@ -30,12 +30,17 @@ Keep this page open too. The sections below help with steps where testers got st
 
 ### Find Share in Safari
 
-The guide asks you to tap Share. Where it is depends on your iPhone software:
+The guide asks you to tap Share. In Safari, look at the bottom of the screen for the Share button: a square with an arrow pointing up.
 
-* Newer: tap the menu button beside the address, then **Share**
-* Older: **Share** is at the bottom of the screen
+* **If you see it**, tap it
+* **If you do not see it**, it is in a menu:
+    * iOS 27: tap the button with lines, to the left of the address, then **Share**
+    * iOS 26: tap the button with three dots, to the right of the address, then **Share**
 
-If you do not see the shortcut in the list, tap **View More** and scroll to the bottom.
+![the button to tap in Safari: the Share button if you see it, or the menu button on iOS 27 or iOS 26](img/xcode-cloud-share.png){width="750"}
+{align="center"}
+
+A list opens. Tap **Set Up Trio Builds**. If you do not see it, tap **View More** and scroll to the bottom. If it is still not there, [add the shortcut](#add-the-shortcut) first.
 
 ### Add the Shortcut
 
@@ -67,7 +72,7 @@ After you tap **Connect GitHub**, you go through a few pages at *GitHub*:
 1. Choose **Only select repositories**. Tap **Select repositories** and choose `Trio`
 1. Tap **Install**
 
-When you see "Xcode Cloud has been successfully connected", go back to the form with Safari's tabs button (two squares, at the bottom right). Do not use the back button. If the form is gone, run the shortcut again; *GitHub* stays connected.
+When you see "Xcode Cloud has been successfully connected", go back to the form with Safari's tabs button (two squares, at the bottom right). If you see a button with three dots there instead, tap it, then **All Tabs**. Do not use the back button. If the form is gone, run the shortcut again; *GitHub* stays connected.
 
 If *Xcode* Cloud is already connected for another app, you see a settings page instead. Scroll down to **Repository access**, add `Trio`, keep what is already there, and tap **Save**.
 
